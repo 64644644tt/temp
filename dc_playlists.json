@@ -427,6 +427,17 @@
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-11-27T16:50:56.104Z"
       }
+    ],
+    "1560323297286029404": [
+      {
+        "title": "blue",
+        "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
+        "author": "yung kai",
+        "duration": "3:34",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-11-29T06:29:22.521Z"
+      }
     ]
   }
 }
