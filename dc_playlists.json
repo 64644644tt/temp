@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Shape of You",
+        "url": "https://open.spotify.com/track/5BhCnMoTq4qI4vf37Ohlkm",
+        "author": "Ed Sheeran",
+        "duration": "3:54",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:30:51.525Z"
+      },
+      {
         "title": "Golden Brown",
         "url": "https://open.spotify.com/track/5GpfyJrKHJI36jDKtQiyGN",
         "author": "The Stranglers",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:11:18.732Z"
-      },
-      {
-        "title": "Good Goodbye",
-        "url": "https://open.spotify.com/track/3cLXrotzCjYCkN73PewALM",
-        "author": "HWASA",
-        "duration": "3:43",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:07:32.606Z"
       }
     ]
   }
