@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Galway Girl",
+        "url": "https://open.spotify.com/track/0afhq8XCExXpqazXczTSve",
+        "author": "Ed Sheeran",
+        "duration": "2:51",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:20:05.808Z"
+      },
+      {
         "title": "Señorita",
         "url": "https://open.spotify.com/track/0TK2YIli7K1leLovkQiNik",
         "author": "Shawn Mendes, Camila Cabello",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T06:58:04.533Z"
-      },
-      {
-        "title": "memories",
-        "url": "https://open.spotify.com/track/12MSmLSGPWulxOPvYBy5Ss",
-        "author": "Maki Otsuki",
-        "duration": "4:26",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T06:53:38.235Z"
       }
     ]
   }
