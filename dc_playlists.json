@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Love Me Like You Do",
+        "url": "https://open.spotify.com/track/0Cy7wt6IlRfBPHXXjmZbcP",
+        "author": "Ellie Goulding",
+        "duration": "4:14",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:30:04.102Z"
+      },
+      {
         "title": "We Don't Talk Anymore (feat. Selena Gomez)",
         "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
         "author": "Charlie Puth, Selena Gomez",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:06:55.755Z"
-      },
-      {
-        "title": "I Don't Wanna Be Sad Forever",
-        "url": "https://open.spotify.com/track/6QIreWRpvQ6HcPGIEO3mTG",
-        "author": "Sinnon Nightcore, Jada Facer, Fly By Nightcore",
-        "duration": "2:05",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:04:16.783Z"
       }
     ]
   }
