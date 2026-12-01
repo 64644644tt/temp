@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Years And Years - Breathe (Lyrics)(Olly Alexander)",
+        "url": "https://youtube.com/watch?v=c7nyleyyL6I",
+        "author": "Lost Panda",
+        "duration": "3:54",
+        "source": "youtube",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:32:25.762Z"
+      },
+      {
         "title": "Shape of You",
         "url": "https://open.spotify.com/track/5BhCnMoTq4qI4vf37Ohlkm",
         "author": "Ed Sheeran",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:15:03.206Z"
-      },
-      {
-        "title": "Hey Daddy - Daddy's Home",
-        "url": "https://open.spotify.com/track/15aEUdynNkvwvICViTwMzv",
-        "author": "dreamsoda",
-        "duration": "3:44",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:11:18.732Z"
       }
     ]
   }
