@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "I Wanna Be Yours",
+        "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "author": "Arctic Monkeys",
+        "duration": "3:04",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:32:43.791Z"
+      },
+      {
         "title": "Years And Years - Breathe (Lyrics)(Olly Alexander)",
         "url": "https://youtube.com/watch?v=c7nyleyyL6I",
         "author": "Lost Panda",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:18:08.525Z"
-      },
-      {
-        "title": "People",
-        "url": "https://open.spotify.com/track/26b3oVLrRUaaybJulow9kz",
-        "author": "Libianca",
-        "duration": "3:05",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:15:03.206Z"
       }
     ]
   }
