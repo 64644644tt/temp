@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Paro",
+        "url": "https://open.spotify.com/track/6nRGPf5tpeJtKpXZO5cgIT",
+        "author": "Aditya Rikhari, UNPLG'd",
+        "duration": "1:10",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:12:32.925Z"
+      },
+      {
         "title": "blue",
         "url": "https://open.spotify.com/track/6W614n8yLUeS3zsZSeBwyq",
         "author": "yung kai",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T06:46:01.760Z"
-      },
-      {
-        "title": "LDR",
-        "url": "https://open.spotify.com/track/3KcBIT6PnRXEE5Ghe3b2ii",
-        "author": "Shoti",
-        "duration": "3:31",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T06:42:30.058Z"
       }
     ]
   }
