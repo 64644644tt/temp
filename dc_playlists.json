@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Sahiba",
+        "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
+        "author": "Aditya Rikhari",
+        "duration": "3:10",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:13:43.627Z"
+      },
+      {
         "title": "Paro",
         "url": "https://open.spotify.com/track/6nRGPf5tpeJtKpXZO5cgIT",
         "author": "Aditya Rikhari, UNPLG'd",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T06:49:34.661Z"
-      },
-      {
-        "title": "It's You",
-        "url": "https://open.spotify.com/track/3HHqVJHqwgkxWhOQ4MhLB6",
-        "author": "Ali Gatie",
-        "duration": "3:33",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T06:46:01.760Z"
       }
     ]
   }
