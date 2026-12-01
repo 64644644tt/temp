@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Despacito",
+        "url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+        "author": "Luis Fonsi, Daddy Yankee",
+        "duration": "3:49",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:03:46.827Z"
+      },
+      {
         "title": "Shape of You",
         "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
         "author": "Ed Sheeran",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T06:36:54.441Z"
-      },
-      {
-        "title": "Suzume",
-        "url": "https://open.spotify.com/track/1n1y2kFPISpF9WGD3JaFo5",
-        "author": "RADWIMPS, Toaka",
-        "duration": "3:59",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T06:32:57.638Z"
       }
     ]
   }
