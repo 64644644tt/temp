@@ -601,6 +601,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "STAY (with Justin Bieber)",
+        "url": "https://open.spotify.com/track/567e29TDzLwZwfDuEpGTwo",
+        "author": "The Kid LAROI, Justin Bieber",
+        "duration": "2:22",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-01T18:08:13.889Z"
+      },
+      {
         "title": "Despacito",
         "url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
         "author": "Luis Fonsi, Daddy Yankee",
@@ -815,15 +824,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T06:39:25.298Z"
-      },
-      {
-        "title": "Apollo",
-        "url": "https://open.spotify.com/track/4AmmVjBLM2vICsO3tgTP0E",
-        "author": "Nightcore High, Timebelle",
-        "duration": "2:30",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T06:36:54.441Z"
       }
     ]
   }
