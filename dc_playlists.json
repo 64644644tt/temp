@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Ice On My Baby",
+        "url": "https://open.spotify.com/track/2DOzJWZCslTQFQPQf6hhhj",
+        "author": "Yung Bleu",
+        "duration": "3:38",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-02T13:41:45.694Z"
+      },
+      {
         "title": "I'll Do It - Slowed Down Version",
         "url": "https://open.spotify.com/track/1lAhLcq9nF1VUKUcEmGrEc",
         "author": "Heidi Montag",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:25:01.612Z"
-      },
-      {
-        "title": "Shinunoga E-Wa",
-        "url": "https://open.spotify.com/track/0o9zmvc5f3EFApU52PPIyW",
-        "author": "Fujii Kaze",
-        "duration": "3:06",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:21:55.593Z"
       }
     ]
   }
