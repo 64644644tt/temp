@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796233313,
+  "updated_at": 1796233316,
   "global_codes": [
     "RBXBACK26"
   ],
@@ -29,19 +29,21 @@
           "streak": 2,
           "level": 3,
           "auto_claim": true,
-          "next_daily_ms": 0,
-          "next_spin_ms": 0,
+          "next_daily_ms": 1796314866168,
+          "next_spin_ms": 1796256000000,
           "socials_done": {
             "Discord": true,
             "Instagram": true,
             "TikTok": true,
             "Facebook": true
           },
-          "redeemed_codes": [],
-          "last_claim_at": 0,
+          "redeemed_codes": [
+            "RBXBACK26"
+          ],
+          "last_claim_at": 1796233316,
           "last_error": "",
           "created_at": 1796233313,
-          "updated_at": 1796233313
+          "updated_at": 1796233316
         }
       ]
     }
