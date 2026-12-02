@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796233280,
+  "updated_at": 1796233313,
   "global_codes": [
     "RBXBACK26"
   ],
@@ -11,7 +11,39 @@
       "full_name": "椹|•sᴇɴᴘᴀɪシ",
       "notify_on_claim": true,
       "created_at": 1796233280,
-      "accounts": []
+      "accounts": [
+        {
+          "id": "c022b33bf1",
+          "email": "arafat@oemails.com",
+          "password_enc": "gAAAAABrEFhhliEeR46ZUxALgK5LC_cEWa3Zl4QmBJZ_4NEIyrzayXNVrm9zYhfgdg0tuUgDNTjHNIt6yFphTzRkAO0uisueAg==",
+          "access_token_enc": "gAAAAABrEFhhNYnzbZn1ACXlaKCbJwUSk_-yFeAjlGlBbHi0FvA1BLD5LVjW4mGg-J8Koz6uVRU5c0uLBIyvMczR_xmPOthvz7RObM5ZCLGkd6AZU5h9_hjqjJhj0DI8ptacO_h2bBAHw_2iwnLPTaHC4PRDZFYHV7r2OLRXOQM4IkaUI97kxSf_k6f3Yiz3NtRbcMVZXcwtuq04OtsW3y9Iwbvx6vqXSwMxIcZUaGbOgv-jtKToXpW7aZIRIC1IKQn3cnnceDWAmfxGgqeP6mZBGuBzNRBZEbd9pgb_BP6CxxtSiH9YkqZjsFrCn6XOivimeDcgIcAaDtdsnaLNfCXgYCOKj5QQ74wjAkw66meB6gAScVK3PQ05D3DXMcUotonZX8azkyWPjfaMt9KZeIZlpMUmfcdLKPLcYpa4TUIM5FiA0sEWLxFu2CESJS1HoFp52IyaH9a8z_MSFqZK8MaxqO-2g4KwKO-h39z4umhC6C5rf6aQMWPkKy4g_gobfcH-PrEaIF5Z",
+          "refresh_token_enc": "gAAAAABrEFhhcQzYKlJtHtI2-6KyppgqQWKfM3ovdpyOLb3HF2NYbmAWL2yZY8gtjgJNBerK7-cT_uOV0NPPnKIX_gH0-P2LXsvWn8J1Rl09uzWZylb9liu7hqUbuQ8gtzBHdLOOY4vq",
+          "access_expires_at": 1796247713255,
+          "backend_uid": "ba__N7YSSl1VSGt9XMUuD04E-",
+          "display_name": "Arafat",
+          "username": "Arafat6021",
+          "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-132F2AF96C148BC1E4E39BB0BBCA768E-Png/100/100/AvatarHeadshot/Png/noFilter",
+          "referral_code": "FMLRSTE8",
+          "coins": 38,
+          "total_earned": 4498,
+          "streak": 2,
+          "level": 3,
+          "auto_claim": true,
+          "next_daily_ms": 0,
+          "next_spin_ms": 0,
+          "socials_done": {
+            "Discord": true,
+            "Instagram": true,
+            "TikTok": true,
+            "Facebook": true
+          },
+          "redeemed_codes": [],
+          "last_claim_at": 0,
+          "last_error": "",
+          "created_at": 1796233313,
+          "updated_at": 1796233313
+        }
+      ]
     }
   }
 }
