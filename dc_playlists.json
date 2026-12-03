@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Van Halen - Right Now (Official Music Video) [HD Remaster]",
+        "url": "https://youtube.com/watch?v=gU7d2EHV_OQ",
+        "author": "Van Halen",
+        "duration": "4:21",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-03T10:41:28.223Z"
+      },
+      {
         "title": "Tare galliyan | slowed+reverb | use earphone",
         "url": "https://www.youtube.com/watch?v=H3Ff9r39JTA",
         "author": "99remix",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-11-29T07:36:43.993Z"
-      },
-      {
-        "title": "夜に駆ける",
-        "url": "https://open.spotify.com/track/6MCjmGYlw6mQVWRFVgBRvB",
-        "author": "YOASOBI",
-        "duration": "4:19",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:34:55.739Z"
       }
     ]
   }
