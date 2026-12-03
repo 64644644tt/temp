@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "People",
+        "url": "https://open.spotify.com/track/26b3oVLrRUaaybJulow9kz",
+        "author": "Libianca",
+        "duration": "3:05",
+        "source": "spotify",
+        "requester": "<@1332208677679005720>",
+        "playedAt": "2026-12-03T08:42:37.210Z"
+      },
+      {
         "title": "Shaky",
         "url": "https://open.spotify.com/track/2HI1eYwbbiJGqi0XaeByOI",
         "author": "Sanju Rathod, G-SPXRK",
@@ -615,15 +624,6 @@
         "source": "youtube",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-11-30T21:56:03.893Z"
-      },
-      {
-        "title": "Sia - Cheap Thrills (Official Lyric Video) ft. Sean Paul",
-        "url": "https://youtube.com/watch?v=nYh-n7EOtMA",
-        "author": "Sia",
-        "duration": "4:22",
-        "source": "youtube",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-11-30T21:51:45.762Z"
       }
     ],
     "1560323297286029404": [
