@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Faded",
+        "url": "https://open.spotify.com/track/698ItKASDavgwZ3WjaWjtz",
+        "author": "Alan Walker",
+        "duration": "3:32",
+        "source": "spotify",
+        "requester": "<@1332208677679005720>",
+        "playedAt": "2026-12-03T09:12:07.322Z"
+      },
+      {
         "title": "Jaane Kyun",
         "url": "https://open.spotify.com/track/6FB83HnxQKgbC9Vqmmsdz2",
         "author": "Tanveer Evan",
@@ -615,15 +624,6 @@
         "source": "youtube",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T08:05:33.908Z"
-      },
-      {
-        "title": "TheFatRat - Fly Away feat. Anjulie",
-        "url": "https://youtube.com/watch?v=cMg8KaMdDYo",
-        "author": "TheFatRat",
-        "duration": "3:15",
-        "source": "youtube",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T08:00:42.350Z"
       }
     ],
     "1560323297286029404": [
