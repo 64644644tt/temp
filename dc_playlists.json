@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Ruth B. - Dandelions (Audio)",
+        "url": "https://www.youtube.com/watch?v=W8a4sUabCUo",
+        "author": "Ruth B.",
+        "duration": "3:55",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-03T10:43:29.186Z"
+      },
+      {
         "title": "Van Halen - Right Now (Official Music Video) [HD Remaster]",
         "url": "https://youtube.com/watch?v=gU7d2EHV_OQ",
         "author": "Van Halen",
@@ -842,15 +851,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-01T06:07:05.093Z"
-      },
-      {
-        "title": "ただ声一つ",
-        "url": "https://open.spotify.com/track/2e1gUS6Wv8GS8ZT6FMeE1J",
-        "author": "Rokudenashi",
-        "duration": "2:42",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-11-29T07:36:43.993Z"
       }
     ]
   }
