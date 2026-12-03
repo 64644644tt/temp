@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "I Wanna Be Yours",
+        "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "author": "Arctic Monkeys",
+        "duration": "3:04",
+        "source": "spotify",
+        "requester": "<@1332208677679005720>",
+        "playedAt": "2026-12-03T08:45:42.481Z"
+      },
+      {
         "title": "People",
         "url": "https://open.spotify.com/track/26b3oVLrRUaaybJulow9kz",
         "author": "Libianca",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-01T11:40:11.812Z"
-      },
-      {
-        "title": "Sean Paul, Dua Lipa - No Lie",
-        "url": "https://youtube.com/watch?v=166tsC3RUcc",
-        "author": "LatinHype",
-        "duration": "3:41",
-        "source": "youtube",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-11-30T21:56:03.893Z"
       }
     ],
     "1560323297286029404": [
