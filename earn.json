@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796314916,
+  "updated_at": 1796342442,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -17,21 +17,21 @@
           "id": "c022b33bf1",
           "email": "arafat@oemails.com",
           "password_enc": "gAAAAABrEFhhliEeR46ZUxALgK5LC_cEWa3Zl4QmBJZ_4NEIyrzayXNVrm9zYhfgdg0tuUgDNTjHNIt6yFphTzRkAO0uisueAg==",
-          "access_token_enc": "gAAAAABrEZckCamCqAD2btscF8dnn49HnAe2xQCaKLGqFWN6Mv3hGnu7-kecZK4JG-xyveeZAK_OEpk7eBEwfKNOXTqarnnwZD1ywAK0o9NI0xzpR3gloR7vKKCWpJZwkwBckDoU7ZLUH99DZQbR0yG1F8LuoWSxeZilvgK4UBSfFvtPSodvxGdFhTr43OzIc0CdZdcYrp5Cdp-m1dwlmXhTJ3QaPrMP7hE0kLj_0aum4nrGbLzA4iKy3YXYReoSCOXOIb69mNE86mAZ-M2omuWIKm5KgKPkYsONgtdapgz0pc6AbwCYMBNPpcY644w4CaSXMGyBObjnRgDBI7Kk-a3K0LphlzRXAqd85_vETqQeZ_pzILhH_tiVf2vzRKgzMFI3pcGVvaqaiHuhypOL4B935UjPmiOhJSBy4o2AZsK_mE0hZ41_bmpUoc9h3OVf1PH4LUjU1_jVhAC3HI-vzjnmEqcDc-usv06XOJb_Np2ZKp876XZ812mgNFDLhFo6eK2s27-BYDiD",
-          "refresh_token_enc": "gAAAAABrEZcknPHgbjBd3d5BLLG8sK4CKhBNUg0mWRzfs7KtHblCj1V90zHkYtr-qPvMTypKi7M1cfGI937IcVVWnkBHCEH66pek78bq3ZwhWjT4SFwQL6MoB1rdRAkdGsghMxvKWIZL",
-          "access_expires_at": 1796329311149,
+          "access_token_enc": "gAAAAABrEgKqTGvPjd7ZGWQBufr5sCGQiQ6GiWXX1c1Rh5CjhUssm_m9GJg1JmUVNnhgMqCwqGDZhTHaDnfsYrc7bVfw6qSsRJc7t3V9bb2h-d3q89F9t0AiV3eGCAaZ983LSt4Xf-BxmxABg24gvw35pffqvgizaEJaMhLCukO9MUGhMV4R6nUfW1zTXcvEhUQdG7fVYy_-WvdLkhM1xl2mp4GuNIJrjvDwYqyXVMdPpPm4cdeCB28r36zMiBMY1V0N0VZP5sPV2t1IhzkEeJMC8BQX1DymoxkmZDZhFrf_KaXSdBedfwPJmPiZ5TY_lnD3xgU8FYYRzGx3IHFeLDOshEiCDwZE8jb2rbvFo6sPusHXwLJ53deYRc6KnqNKgINWo0D01DKUFvqlrYO-OXmq7DSM75QepkJwio0Mx9C5hPEGndo1p0nSJSv1tMrJM7Qlh1G6JiKC7ddGCo-mexw_KeBeBvpa0C-e8JNp1-w4HYw18BN0vJ8Ym8lJDa6vgmLQl4OEMDwx",
+          "refresh_token_enc": "gAAAAABrEgKqU6OdpzifbNtEudD-DDoqARYFu0td1CHvaHMsNY5SBRinI1PjTOJ1VGyRYtp6JCn_ntURXRnzexSqcDGJ2lqGtZGFkM6gh6f_DGoG_KZy-D6qFzDTjdu_QMyd7B-DQXYW",
+          "access_expires_at": 1796356840216,
           "backend_uid": "ba__N7YSSl1VSGt9XMUuD04E-",
           "display_name": "Arafat",
           "username": "Arafat6021",
           "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-132F2AF96C148BC1E4E39BB0BBCA768E-Png/100/100/AvatarHeadshot/Png/noFilter",
           "referral_code": "FMLRSTE8",
-          "coins": 353,
+          "coins": 403,
           "total_earned": 4788,
           "streak": 3,
           "level": 4,
           "auto_claim": true,
           "next_daily_ms": 1796401311688,
-          "next_spin_ms": 1796342400000,
+          "next_spin_ms": 1796428800000,
           "socials_done": {
             "Discord": true,
             "Instagram": true,
@@ -42,10 +42,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796314916,
+          "last_claim_at": 1796342441,
           "last_error": "",
           "created_at": 1796233313,
-          "updated_at": 1796314916
+          "updated_at": 1796342442
         }
       ]
     }
