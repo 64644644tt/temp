@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Bhalobasa Dao Bhalobasa Nao",
+        "url": "https://open.spotify.com/track/4uqrDdawq9ZR7YCOSghfAx",
+        "author": "Habib Wahid",
+        "duration": "4:35",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-04T15:25:44.524Z"
+      },
+      {
         "title": "Tumi Jaio Na",
         "url": "https://open.spotify.com/track/3ghTff4zcOR6hZOVWaeHtu",
         "author": "Master-D, Mumzy Stranger",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-01T18:13:43.627Z"
-      },
-      {
-        "title": "Paro",
-        "url": "https://open.spotify.com/track/6nRGPf5tpeJtKpXZO5cgIT",
-        "author": "Aditya Rikhari, UNPLG'd",
-        "duration": "1:10",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-01T18:12:32.925Z"
       }
     ]
   }
