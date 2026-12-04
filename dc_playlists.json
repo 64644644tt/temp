@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Ekhon Ami",
+        "url": "https://open.spotify.com/track/0draAbXHXtihM2KZetuhXU",
+        "author": "Shopnolok OV",
+        "duration": "5:00",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-04T16:39:42.597Z"
+      },
+      {
         "title": "Shudhu Tomake",
         "url": "https://open.spotify.com/track/3RWGr29hPAiagbNClOMnhI",
         "author": "FRANKLIN",
@@ -842,15 +851,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-03T10:43:29.186Z"
-      },
-      {
-        "title": "Van Halen - Right Now (Official Music Video) [HD Remaster]",
-        "url": "https://youtube.com/watch?v=gU7d2EHV_OQ",
-        "author": "Van Halen",
-        "duration": "4:21",
-        "source": "youtube",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-03T10:41:28.223Z"
       }
     ]
   }
