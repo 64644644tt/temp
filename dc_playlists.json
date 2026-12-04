@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Aalo",
+        "url": "https://open.spotify.com/track/73A0vbBCTdSuyno6KVD5Vy",
+        "author": "Tahsan",
+        "duration": "4:34",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-04T16:08:08.059Z"
+      },
+      {
         "title": "Khoka",
         "url": "https://open.spotify.com/track/1xYqFQQnf9dTGzu854S3gl",
         "author": "Pritom Hasan, Ferdouse Wahid",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-02T13:37:47.246Z"
-      },
-      {
-        "title": "I Wanna Be Yours",
-        "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
-        "author": "Arctic Monkeys",
-        "duration": "3:04",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-01T18:32:43.791Z"
       }
     ]
   }
