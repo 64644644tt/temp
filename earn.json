@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796344904,
+  "updated_at": 1796344909,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -53,7 +53,7 @@
         }
       ],
       "auto_redeem_codes": true,
-      "visual_mode": false,
+      "visual_mode": true,
       "working_codes": [
         {
           "code": "RBXBACK26",
