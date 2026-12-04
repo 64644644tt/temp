@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796342442,
+  "updated_at": 1796344664,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -46,6 +46,15 @@
           "last_error": "",
           "created_at": 1796233313,
           "updated_at": 1796342442
+        }
+      ],
+      "auto_redeem_codes": true,
+      "visual_mode": true,
+      "working_codes": [
+        {
+          "code": "RBXBACK26",
+          "added_at": 1796344664,
+          "last_coins": 0
         }
       ]
     }
