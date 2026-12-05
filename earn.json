@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796428818,
+  "updated_at": 1796428824,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -55,15 +55,15 @@
           "id": "4482bc1964",
           "email": "arafatxfb602@gmail.com",
           "password_enc": "gAAAAABrElpIcGMNFWrWc9MrQIHdVt_MpBexsfkLM8Y2FPJIA3chCxSfChMjZ2xGVZJ86ylGJ11POZwq7LEaM9UlyaXCvAr1zg==",
-          "access_token_enc": "gAAAAABrEwNSXpIq5knAHZJ5VuxAzzBcKYZ9C5l-fAUsRjd9Knw3_t5kQrMRuLF9bXO9LyjyIBvcg6C-9C-IPlM_3FBPfkghyzMap2rNV6nFOsMuE1sPUgDwHr2lTefeO1YTOnOFqm8KOvUoODKeoH46-l-NFjc_99NqzIRPktBcrPAfcyayW-acSydyo1EPDS_o7f-pBx8UsOKRiVTj9ZDpoY6bQkgdhHGuCDZGpltu7cPBqk2IqzxhzPYBmYTKtEzUNsQ--vYvAMc87BpMQle9dstqbTl8qNcSauQ7DJIEOq8BuIbqGIerHpU1XjzoU9SDaFQ0FbpSiJSM3k99J2o7GVrMR2PQG7EWBxsoioaFgdSeBrxDi89EWlNuCQar9h3JwJ4xye5rpfBgh--GJvSbBGgkVEtd8DHEkrd5OUgxIovOuKKWUeO-QfJPEsSkeD88VO7FRJMWFlW-2WzJwf4ChOGK4ps2FYVat_tcEWW9uuJUiTXuXcZ3aYGN_0YLRmAIhOGnx4D_",
-          "refresh_token_enc": "gAAAAABrEwNSxx149SaoEOq--2N5TYUpN9oMTzSlTa7SWIJTsMwxAqseuXalmrgHAHEtpgh_fgRZnfACywH3IhSOzXuH8irlyD6cXt0zLyCEgMXbVX-DA-L1twk0YXfHg2cMsb2wf6KU",
-          "access_expires_at": 1796422544977,
+          "access_token_enc": "gAAAAABrE1QY6X-obY4Z8hNGA5cvQKs_OP9NnnJcEmZihdU6E3lj3Hb-AKtLCfLM1y9mCZZKMo06TqRArsAM_LetnjOaER03enrcUjmPRF1aB0DwveQ9uXJ1LWitsQwrIRpPzzZvY2gVn48PpfdDSdmWevatpz8yEWONs3npBPKEHqkzfyYPLkQqVJUppbTawCCKt4Ry7y9Ruzigwad0JGXc9yxWCST5b7dolTsx7Yv8MLBp9iQiEQPfxZsd9zBGFR4tpwfYdnIx7b7RfYMycd1LAXxDXXCxMeQFPpFlYaWSgFNJqmrkpsR1yvH4--A2lOnmCYZl6J6Yv1RdWVE5Pd_j2mRrMKJ6fKNlmeOx4xeBCqcDyMHCeMl33u1EJSg_salOgY6LFaTrhqUZ9TS28u3jYcWmF6MspqPwv42WyzsDULyAYZzZQSk-wxxpJbb09aFSIzMeE1xVhyxEvpylSTU3HqvfSuWGFYMl2j9NW_66LpHCOEqjVMQUiLNZ-iazNe0DkVX2Irvk",
+          "refresh_token_enc": "gAAAAABrE1QYRM8BZA1_zDm7ScHv0ksiGQ0I3D_jFxm5Iub1gh4ZbhGCeyPDLj1P5CitLpNQDVxx27U9R4MWaHq4Su2In5Z0uDXsuaKRVnyLcScCkilMgvCdgDwHvZgYIiA2uYmA0jhr",
+          "access_expires_at": 1796443222751,
           "backend_uid": "ba_EV_jmo9_HPmu1-jcxWkG2G",
           "display_name": "Userad1663b2",
           "username": "Userad1663b2",
           "avatar_url": null,
           "referral_code": "CHZ3E6FK",
-          "coins": 745,
+          "coins": 795,
           "total_earned": 730,
           "streak": 1,
           "level": 1,
@@ -72,7 +72,7 @@
           "streak_freezes": 1,
           "auto_claim": true,
           "next_daily_ms": 1796451273477,
-          "next_spin_ms": 1796428800000,
+          "next_spin_ms": 1796515200000,
           "next_sponsor_claim_ms": 1796429746105,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
@@ -85,10 +85,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796408146,
+          "last_claim_at": 1796428824,
           "last_error": "",
           "created_at": 1796364872,
-          "updated_at": 1796408146
+          "updated_at": 1796428824
         }
       ],
       "auto_redeem_codes": true,
