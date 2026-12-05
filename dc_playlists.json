@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Con Calma",
+        "url": "https://open.spotify.com/track/5w9c2J52mkdntKOmRLeM2m",
+        "author": "Daddy Yankee, Snow",
+        "duration": "3:13",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T08:43:43.370Z"
+      },
+      {
         "title": "Kavkaz",
         "url": "https://open.spotify.com/track/7yoqSltRmGVlJF34OdLyZG",
         "author": "starly",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-04T15:17:57.606Z"
-      },
-      {
-        "title": "CMA - Caught In Our Thoughts",
-        "url": "https://youtube.com/watch?v=CNGIgSfswro",
-        "author": "SuicideSheeep",
-        "duration": "4:27",
-        "source": "youtube",
-        "requester": "<@566178362326777856>",
-        "playedAt": "2026-12-03T19:52:40.768Z"
       }
     ]
   }
