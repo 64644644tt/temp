@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Sou Favela",
+        "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
+        "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
+        "duration": "3:30",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T10:06:51.800Z"
+      },
+      {
         "title": "Take Me In Your Arms (Slowed + Reverb)",
         "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
         "author": "Kawtar",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T08:57:47.732Z"
-      },
-      {
-        "title": "ENMF (ULTRA)",
-        "url": "https://open.spotify.com/track/7gV4yvRe0p7lw38p5loqvh",
-        "author": "Jb no beat, Médio grave, KEVYANGYUE",
-        "duration": "1:20",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T08:56:57.687Z"
       }
     ]
   }
