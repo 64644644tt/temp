@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796431608,
+  "updated_at": 1796435233,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -25,8 +25,8 @@
           "username": "Arafat6021",
           "avatar_url": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-132F2AF96C148BC1E4E39BB0BBCA768E-Png/100/100/AvatarHeadshot/Png/noFilter",
           "referral_code": "FMLRSTE8",
-          "coins": 827,
-          "total_earned": 5197,
+          "coins": 830,
+          "total_earned": 5200,
           "streak": 4,
           "level": 4,
           "auto_claim": true,
@@ -42,11 +42,11 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796431608,
+          "last_claim_at": 1796435233,
           "last_error": "",
           "created_at": 1796233313,
-          "updated_at": 1796431608,
-          "next_sponsor_claim_ms": 1796435207212,
+          "updated_at": 1796435233,
+          "next_sponsor_claim_ms": 1796438832318,
           "health": "excellent",
           "is_vip": false,
           "streak_freezes": 1
