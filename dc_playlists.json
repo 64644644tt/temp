@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "We Don't Talk Anymore - slowed + reverb",
+        "url": "https://open.spotify.com/track/3ayw8SbPody3Z8MEz1dB9s",
+        "author": "vupix",
+        "duration": "1:19",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T09:42:36.952Z"
+      },
+      {
         "title": "Gangnam Style X Give Me Everything",
         "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
         "author": "Six Dior",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-04T16:39:42.597Z"
-      },
-      {
-        "title": "Shudhu Tomake",
-        "url": "https://open.spotify.com/track/3RWGr29hPAiagbNClOMnhI",
-        "author": "FRANKLIN",
-        "duration": "4:41",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-04T16:34:19.546Z"
       }
     ]
   }
