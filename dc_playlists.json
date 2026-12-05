@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Right Now (Na Na Na)",
+        "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
+        "author": "Akon",
+        "duration": "4:01",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T10:16:58.533Z"
+      },
+      {
         "title": "Базовый минимум - Slow Version",
         "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
         "author": "SABI, MIA BOYKA",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T09:11:38.597Z"
-      },
-      {
-        "title": "Push The Feeling On - Mk Dub Revisited Edit",
-        "url": "https://open.spotify.com/track/1EWsVHU4FNAdtN4R8FETag",
-        "author": "Nightcrawlers, MK",
-        "duration": "4:03",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T09:07:34.898Z"
       }
     ]
   }
