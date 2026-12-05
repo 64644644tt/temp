@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "blue",
+        "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
+        "author": "yung kai",
+        "duration": "3:34",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T13:31:30.870Z"
+      },
+      {
         "title": "Barsaat X Spider-Man (Brand New Day Edition)",
         "url": "https://www.youtube.com/watch?v=tMDWRDt2GTE",
         "author": "Banjaare",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T09:16:31.487Z"
-      },
-      {
-        "title": "Elefante",
-        "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
-        "author": "NK",
-        "duration": "2:42",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T09:13:48.934Z"
       }
     ]
   }
