@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Take Me In Your Arms (Slowed + Reverb)",
+        "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
+        "author": "Kawtar",
+        "duration": "1:48",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T10:05:03.300Z"
+      },
+      {
         "title": "take me in your arms",
         "url": "https://open.spotify.com/track/5PpXRxXARzwbsQscABhhDz",
         "author": "Sad Pilot",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T08:56:57.687Z"
-      },
-      {
-        "title": "Illusionary Daytime x Trackmaker",
-        "url": "https://open.spotify.com/track/4c7WJxHXBNtvA4pfhIYcC4",
-        "author": "Moonshine, CSVZX",
-        "duration": "1:05",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T08:53:46.910Z"
       }
     ]
   }
