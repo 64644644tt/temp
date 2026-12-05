@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Bad Boy - slowed to perfection",
+        "url": "https://open.spotify.com/track/6oI1RI0BHTRjEmSiOiJkZd",
+        "author": "Luke Muzzic",
+        "duration": "3:14",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T09:36:20.052Z"
+      },
+      {
         "title": "Fuera Del Planeta - Instrumental Slowed",
         "url": "https://open.spotify.com/track/2Qti0FN1VOAy2CaXcFSawr",
         "author": "OutsU",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-04T16:28:48.440Z"
-      },
-      {
-        "title": "Proticchobi",
-        "url": "https://open.spotify.com/track/1cO5oG1LoTyimmlKT30pS2",
-        "author": "BAGDHARA",
-        "duration": "5:23",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-04T16:23:25.139Z"
       }
     ]
   }
