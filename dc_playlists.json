@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Barsaat X Spider-Man (Brand New Day Edition)",
+        "url": "https://www.youtube.com/watch?v=tMDWRDt2GTE",
+        "author": "Banjaare",
+        "duration": "3:06",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T13:28:11.057Z"
+      },
+      {
         "title": "Right Now (Na Na Na)",
         "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
         "author": "Akon",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T09:13:48.934Z"
-      },
-      {
-        "title": "Hey Daddy - Daddy's Home TikTok Remix",
-        "url": "https://open.spotify.com/track/3U1m5QboYQRCNgySwPHTyy",
-        "author": "dreamsoda",
-        "duration": "2:10",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T09:11:38.597Z"
       }
     ]
   }
