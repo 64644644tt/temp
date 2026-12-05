@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Базовый минимум - Slow Version",
+        "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
+        "author": "SABI, MIA BOYKA",
+        "duration": "2:49",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T10:15:38.462Z"
+      },
+      {
         "title": "Illusionary Daytime x Trackmaker - Official",
         "url": "https://open.spotify.com/track/2amIXnCzYBU0TMjuoslLwx",
         "author": "SHIRFINE",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T09:07:34.898Z"
-      },
-      {
-        "title": "Mala - Slowed",
-        "url": "https://open.spotify.com/track/69ApXUBwoP79KuaLkkINXI",
-        "author": "MysticDreamer, skippless",
-        "duration": "3:47",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T09:03:47.699Z"
       }
     ]
   }
