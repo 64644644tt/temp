@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Elefante",
+        "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
+        "author": "NK",
+        "duration": "2:42",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T09:13:48.934Z"
+      },
+      {
         "title": "Hey Daddy - Daddy's Home TikTok Remix",
         "url": "https://open.spotify.com/track/3U1m5QboYQRCNgySwPHTyy",
         "author": "dreamsoda",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-04T15:52:53.790Z"
-      },
-      {
-        "title": "Ichchey Manush",
-        "url": "https://open.spotify.com/track/1RYF51qK3ORVyyqh5o6HhH",
-        "author": "Shawon Gaanwala",
-        "duration": "4:17",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-04T15:48:35.538Z"
       }
     ]
   }
