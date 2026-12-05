@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "MONTAGEM ALQUIMIA - SLOWED",
+        "url": "https://open.spotify.com/track/0vmFuEhyHR8SbOhDFq021Y",
+        "author": "h6itam, n7san7os, Mc Menor Do Alvorada",
+        "duration": "1:53",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-05T09:25:30.175Z"
+      },
+      {
         "title": "Don't Copy My Flow",
         "url": "https://open.spotify.com/track/44HTE9IdjUk01DEAp54amH",
         "author": "фрози, Mwizz, George Kipa",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-04T16:12:16.465Z"
-      },
-      {
-        "title": "Aalo",
-        "url": "https://open.spotify.com/track/73A0vbBCTdSuyno6KVD5Vy",
-        "author": "Tahsan",
-        "duration": "4:34",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-04T16:08:08.059Z"
       }
     ]
   }
