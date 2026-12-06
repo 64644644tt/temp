@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796531040,
+  "updated_at": 1796531045,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -150,9 +150,9 @@
           "is_vip": false,
           "streak_freezes": 1,
           "auto_claim": true,
-          "next_daily_ms": 0,
-          "next_spin_ms": 0,
-          "next_sponsor_claim_ms": 0,
+          "next_daily_ms": 1796617402411,
+          "next_spin_ms": 1796601600000,
+          "next_sponsor_claim_ms": 1796552643430,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
             "Discord": true,
@@ -160,11 +160,14 @@
             "TikTok": true,
             "Facebook": true
           },
-          "redeemed_codes": [],
-          "last_claim_at": 0,
+          "redeemed_codes": [
+            "RBXBACK26",
+            "RBX7777"
+          ],
+          "last_claim_at": 1796531045,
           "last_error": "",
           "created_at": 1796531040,
-          "updated_at": 1796531040
+          "updated_at": 1796531045
         }
       ],
       "auto_redeem_codes": true,
