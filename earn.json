@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796533633,
+  "updated_at": 1796533646,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -90,45 +90,6 @@
           "last_error": "",
           "created_at": 1796364872,
           "updated_at": 1796516368
-        },
-        {
-          "id": "89cb725b8e",
-          "email": "arafatsarder600@gmail.com",
-          "password_enc": "gAAAAABrFOM64tBQpyNB6C4V3FoxBKOlRVcn6xDAzVffU9rHQsi1Fqz3dsH49J44d7y1pgAjppJuYMp09BgqAqKJecaUP-HiQg==",
-          "access_token_enc": "gAAAAABrFOM6Bqz1deRHmyHoRklx1FonARjpIXsU9X2GGuW-xd5J16x4RiXeOwNvB3HbbOVc8PfNsNeLpPKrF308Z8L85_6wlFJH-eAmdae_qfybWG_NnOA759JqXG-nfbmO67srzb1kulLQaols_fBJOMbzkbXbVuUFI3hs-9CQahcardg745gpERXI-m5h-b9OH2gb9IqUSYL94cnmiXKMRnc1GK8goVfep8OCWQ7m7Tq4o4S58TnXIX_K9pMdYju8qgKrF7nK2BzoDLwD9yyTnv0WIBp9dcgFzUqVXWGjjxSonjegy9TQ6oQoXf4-vg_prTO3kFjKIsVFzlnVEhgdhqW3HfDT2IlW-DUHyRTkWj5oABAvOFnDstqqboKR3SZdq0KDSGQB-chTRzIEsYR-3pfmRVDzTC2vCl5vHxpMYQl1iNKa44rXUXUd8DQFTBIKeMbkyTETGOxGh5_avl_7z0BwfxsQ_h94xxeWPwqOifYvvFwjisoqhrqxP-uHPxxGMnS2_ge6K7e7KkAKZ69XZMsaHwRV6w==",
-          "refresh_token_enc": "gAAAAABrFOM6ZVG7J_iQSXHcLrZkfIwwd1erbKpNWThVVjs_g4p0CYxHjfvWZVsCXxxS19iMWnWL1vinGb56bZUjuQPKkyqbJ6lvFaFD96O9wAevi9QA7nlTDA1UdR6Z4SCsYMZ3Bkxv",
-          "access_expires_at": 1796545400385,
-          "backend_uid": "ba_cL11RyCLCj9442HIdxj4Ov",
-          "display_name": "Usera3c1d5e0",
-          "username": "Usera3c1d5e0",
-          "avatar_url": null,
-          "referral_code": "XQZRSG7T",
-          "coins": 825,
-          "total_earned": 810,
-          "streak": 1,
-          "level": 1,
-          "health": "excellent",
-          "is_vip": false,
-          "streak_freezes": 1,
-          "auto_claim": true,
-          "next_daily_ms": 1796617402411,
-          "next_spin_ms": 1796601600000,
-          "next_sponsor_claim_ms": 1796552606926,
-          "next_sponsor_submit_ms": 0,
-          "socials_done": {
-            "Discord": true,
-            "Instagram": true,
-            "TikTok": true,
-            "Facebook": true
-          },
-          "redeemed_codes": [
-            "RBXBACK26",
-            "RBX7777"
-          ],
-          "last_claim_at": 1796531009,
-          "last_error": "",
-          "created_at": 1796531002,
-          "updated_at": 1796533604
         },
         {
           "id": "ad02a64f6d",
