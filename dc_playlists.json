@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Shape of You",
+        "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+        "author": "Ed Sheeran",
+        "duration": "3:54",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-06T18:33:15.775Z"
+      },
+      {
         "title": "Dandelions",
         "url": "https://open.spotify.com/track/2eAvDnpXP5W0cVtiI0PUxV",
         "author": "Ruth B.",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T08:42:37.210Z"
-      },
-      {
-        "title": "Shaky",
-        "url": "https://open.spotify.com/track/2HI1eYwbbiJGqi0XaeByOI",
-        "author": "Sanju Rathod, G-SPXRK",
-        "duration": "2:55",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T08:39:41.512Z"
       }
     ],
     "1560323297286029404": [
