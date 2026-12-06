@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Señorita",
+        "url": "https://open.spotify.com/track/0TK2YIli7K1leLovkQiNik",
+        "author": "Shawn Mendes, Camila Cabello",
+        "duration": "3:11",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-06T18:51:17.762Z"
+      },
+      {
         "title": "Sahiba",
         "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
         "author": "Aditya Rikhari",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:00:10.230Z"
-      },
-      {
-        "title": "Shayad",
-        "url": "https://open.spotify.com/track/1smFN2CLqGROu0J0UyvDfL",
-        "author": "Pritam, Arijit Singh",
-        "duration": "4:08",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T08:56:01.718Z"
       }
     ],
     "1560323297286029404": [
