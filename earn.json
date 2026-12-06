@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796531002,
+  "updated_at": 1796531009,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -103,29 +103,32 @@
           "username": "Usera3c1d5e0",
           "avatar_url": null,
           "referral_code": "XQZRSG7T",
-          "coins": 60,
-          "total_earned": 60,
-          "streak": 0,
+          "coins": 745,
+          "total_earned": 730,
+          "streak": 1,
           "level": 1,
           "health": "excellent",
           "is_vip": false,
           "streak_freezes": 1,
           "auto_claim": true,
-          "next_daily_ms": 0,
-          "next_spin_ms": 0,
-          "next_sponsor_claim_ms": 0,
+          "next_daily_ms": 1796617402411,
+          "next_spin_ms": 1796601600000,
+          "next_sponsor_claim_ms": 1796552606926,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
-            "Discord": false,
-            "Instagram": false,
-            "TikTok": false,
-            "Facebook": false
+            "Discord": true,
+            "Instagram": true,
+            "TikTok": true,
+            "Facebook": true
           },
-          "redeemed_codes": [],
-          "last_claim_at": 0,
+          "redeemed_codes": [
+            "RBXBACK26",
+            "RBX7777"
+          ],
+          "last_claim_at": 1796531009,
           "last_error": "",
           "created_at": 1796531002,
-          "updated_at": 1796531002
+          "updated_at": 1796531009
         }
       ],
       "auto_redeem_codes": true,
