@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796533595,
+  "updated_at": 1796533604,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -103,8 +103,8 @@
           "username": "Usera3c1d5e0",
           "avatar_url": null,
           "referral_code": "XQZRSG7T",
-          "coins": 820,
-          "total_earned": 805,
+          "coins": 825,
+          "total_earned": 810,
           "streak": 1,
           "level": 1,
           "health": "excellent",
@@ -128,7 +128,7 @@
           "last_claim_at": 1796531009,
           "last_error": "",
           "created_at": 1796531002,
-          "updated_at": 1796531264
+          "updated_at": 1796533604
         },
         {
           "id": "ad02a64f6d",
