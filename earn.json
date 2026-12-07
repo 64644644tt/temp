@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796660911,
+  "updated_at": 1796661017,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -129,6 +129,42 @@
           "last_error": "",
           "created_at": 1796531040,
           "updated_at": 1796660911
+        },
+        {
+          "id": "b308b07e5e",
+          "email": "arafat602@oemails.com",
+          "password_enc": "gAAAAABrFt8ZzZYHhSefS0VIJjqEyJeMccSpwSdvIcAu2v082PZCwBvZ8lKTh5HA40pWo2ZBoARtbC54TPs2HQW7KtkCsyELRQ==",
+          "access_token_enc": "gAAAAABrFt8ZIQN6knEer3WEPpmvVPzL0BzGL40q78LJnvzkMFF11KNdtbAUmhIr5KdCQNCtIUAl31dVQ5Geff1aSW2H5NrY8c-SW0ZQyeK7w90SCvziLExkvsa5sCUvXgRMJxcyVghLX98sK_WguqTk2Yzh1o5zXHO5DjqLFGUqP-ILjLv_UBJy5N_xZif_FGH6OogjoKzu7Yj9bzyFmlYVfwRK0TdWpNKFfRRGokpggmKSr2Klxlw44yDWOBIk6h9hv-mXCk36homb1QK669EDblZ__WuHMuv1ETCghvhdqwctwONKqTStMoQxaPAU4ncX66dZtzuOo_IC6aK7tk6zD_hF0AWeRg1j7pOq2Zm3x4w_BHddyjGGXwoeIEYN-NznTwa9Q0edv60ZlEt8fwT-HVVOSZ1LzZowrkNlwTIzzKwH4gZdSRqN008a_Y3quNdOJuRy2lpwaM_DKQp8beAjxowqkGJQcEE86QesMS-mCnQxdzc3ULnKT0Pecd0gzh9NZkWbMnP9",
+          "refresh_token_enc": "gAAAAABrFt8ZfIfJntIJhnXMJiR4aN2eg0uL98LwyU2aq9oOXIaz9OwuYCnPsrqJtdEe6sDWeWxIiwKoRSFJzWkl4EBMt-_1_-fmRm4i54dnYmkIouU0MfDPeJV2OsjdD9EI9nRu8iud",
+          "access_expires_at": 1796675414258,
+          "backend_uid": "ba_9c6fXoegKhJ4wApWT2EsQl",
+          "display_name": "Usereb5a65b9",
+          "username": "Usereb5a65b9",
+          "avatar_url": null,
+          "referral_code": "V7UX8GEE",
+          "coins": 60,
+          "total_earned": 60,
+          "streak": 0,
+          "level": 1,
+          "health": "excellent",
+          "is_vip": false,
+          "streak_freezes": 1,
+          "auto_claim": true,
+          "next_daily_ms": 0,
+          "next_spin_ms": 0,
+          "next_sponsor_claim_ms": 0,
+          "next_sponsor_submit_ms": 0,
+          "socials_done": {
+            "Discord": false,
+            "Instagram": false,
+            "TikTok": false,
+            "Facebook": false
+          },
+          "redeemed_codes": [],
+          "last_claim_at": 0,
+          "last_error": "",
+          "created_at": 1796661017,
+          "updated_at": 1796661017
         }
       ],
       "auto_redeem_codes": true,
