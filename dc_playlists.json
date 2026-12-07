@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Tare galliyan | slowed+reverb | use earphone",
+        "url": "https://www.youtube.com/watch?v=H3Ff9r39JTA",
+        "author": "99remix",
+        "duration": "6:42",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-07T15:37:52.439Z"
+      },
+      {
         "title": "John Michael Howell - Fairy [OFFICIAL LYRIC VIDEO]",
         "url": "https://youtube.com/watch?v=Z2daIuVk0wY",
         "author": "JohnMichaelHowell",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T09:43:56.582Z"
-      },
-      {
-        "title": "We Don't Talk Anymore - slowed + reverb",
-        "url": "https://open.spotify.com/track/3ayw8SbPody3Z8MEz1dB9s",
-        "author": "vupix",
-        "duration": "1:19",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T09:42:36.952Z"
       }
     ]
   }
