@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796601617,
+  "updated_at": 1796601621,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -103,7 +103,7 @@
           "username": "Usera3c1d5e0",
           "avatar_url": null,
           "referral_code": "XQZRSG7T",
-          "coins": 825,
+          "coins": 875,
           "total_earned": 810,
           "streak": 1,
           "level": 1,
@@ -112,7 +112,7 @@
           "streak_freezes": 1,
           "auto_claim": true,
           "next_daily_ms": 1796617402411,
-          "next_spin_ms": 1796601600000,
+          "next_spin_ms": 1796688000000,
           "next_sponsor_claim_ms": 1796617589349,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
@@ -125,10 +125,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796595989,
+          "last_claim_at": 1796601621,
           "last_error": "",
           "created_at": 1796531040,
-          "updated_at": 1796595989
+          "updated_at": 1796601621
         }
       ],
       "auto_redeem_codes": true,
