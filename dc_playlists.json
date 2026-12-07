@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "落泪dj-(康熙/TOYOKI)我真的特别爱你 为什么你会流泪!「月薪喵手势舞」",
+        "url": "https://www.youtube.com/watch?v=09a3yaXl_Qw",
+        "author": "Quywy",
+        "duration": "N/A",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-07T17:53:03.501Z"
+      },
+      {
         "title": "Mitwa - Full Video | Shahrukh Khan | Rani Mukherjee | Shafqat Amanat Ali | Shankar Mahadevan | KANK",
         "url": "https://www.youtube.com/watch?v=ru_5PA8cwkE",
         "author": "Sony Music India",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T10:05:03.300Z"
-      },
-      {
-        "title": "take me in your arms",
-        "url": "https://open.spotify.com/track/5PpXRxXARzwbsQscABhhDz",
-        "author": "Sad Pilot",
-        "duration": "1:49",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T10:03:13.401Z"
       }
     ]
   }
