@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "I Wanna Be Yours",
+        "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "author": "Arctic Monkeys",
+        "duration": "3:04",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T21:34:13.428Z"
+      },
+      {
         "title": "We Don't Talk Anymore (feat. Selena Gomez)",
         "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
         "author": "Charlie Puth, Selena Gomez",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-06T18:37:09.849Z"
-      },
-      {
-        "title": "Shape of You",
-        "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
-        "author": "Ed Sheeran",
-        "duration": "3:54",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-06T18:33:15.775Z"
       }
     ],
     "1560323297286029404": [
