@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Breathe",
+        "url": "https://open.spotify.com/track/267nfLfaSSDa9ivHncHynh",
+        "author": "Olly Alexander (Years & Years)",
+        "duration": "3:53",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T22:02:14.288Z"
+      },
+      {
         "title": "Copines",
         "url": "https://open.spotify.com/track/1Bhm5HNO1cq8olDbBmokyL",
         "author": "Aya Nakamura",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T20:56:25.168Z"
-      },
-      {
-        "title": "Shape of You",
-        "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
-        "author": "Ed Sheeran",
-        "duration": "3:54",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-08T20:52:30.665Z"
       }
     ],
     "1560323297286029404": [
