@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796692573,
+  "updated_at": 1796692581,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -181,29 +181,32 @@
           "username": "Userc18a1004",
           "avatar_url": null,
           "referral_code": "MANARZWF",
-          "coins": 60,
-          "total_earned": 60,
-          "streak": 0,
+          "coins": 755,
+          "total_earned": 730,
+          "streak": 1,
           "level": 1,
           "health": "excellent",
           "is_vip": false,
           "streak_freezes": 1,
           "auto_claim": true,
-          "next_daily_ms": 0,
-          "next_spin_ms": 0,
-          "next_sponsor_claim_ms": 0,
+          "next_daily_ms": 1796778971921,
+          "next_spin_ms": 1796774400000,
+          "next_sponsor_claim_ms": 1796714179001,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
-            "Discord": false,
-            "Instagram": false,
-            "TikTok": false,
-            "Facebook": false
+            "Discord": true,
+            "Instagram": true,
+            "TikTok": true,
+            "Facebook": true
           },
-          "redeemed_codes": [],
-          "last_claim_at": 0,
+          "redeemed_codes": [
+            "RBXBACK26",
+            "RBX7777"
+          ],
+          "last_claim_at": 1796692581,
           "last_error": "",
           "created_at": 1796692573,
-          "updated_at": 1796692573
+          "updated_at": 1796692581
         }
       ],
       "auto_redeem_codes": true,
