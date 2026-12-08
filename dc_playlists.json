@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Copines",
+        "url": "https://open.spotify.com/track/1Bhm5HNO1cq8olDbBmokyL",
+        "author": "Aya Nakamura",
+        "duration": "2:52",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T22:00:04.049Z"
+      },
+      {
         "title": "love nwantiti (feat. Dj Yo! & AX'EL) - Remix",
         "url": "https://open.spotify.com/track/4gvrJnKCKIPiacNsWVQwEU",
         "author": "CKay, Dj Yo!, AX'EL",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T20:52:30.665Z"
-      },
-      {
-        "title": "John Michael Howell - Fairy (Lyrics)",
-        "url": "https://youtube.com/watch?v=jVDKbCslLQQ",
-        "author": "Cakes & Eclairs",
-        "duration": "3:01",
-        "source": "youtube",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-07T11:51:01.470Z"
       }
     ],
     "1560323297286029404": [
