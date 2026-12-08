@@ -631,6 +631,15 @@
         "title": "落泪dj-(康熙/TOYOKI)我真的特别爱你 为什么你会流泪!「月薪喵手势舞」",
         "url": "https://www.youtube.com/watch?v=09a3yaXl_Qw",
         "author": "Quywy",
+        "duration": "2:28",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-08T10:39:23.125Z"
+      },
+      {
+        "title": "落泪dj-(康熙/TOYOKI)我真的特别爱你 为什么你会流泪!「月薪喵手势舞」",
+        "url": "https://www.youtube.com/watch?v=09a3yaXl_Qw",
+        "author": "Quywy",
         "duration": "N/A",
         "source": "youtube",
         "requester": "<@1203088649558687831>",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T10:06:51.800Z"
-      },
-      {
-        "title": "Take Me In Your Arms (Slowed + Reverb)",
-        "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
-        "author": "Kawtar",
-        "duration": "1:48",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T10:05:03.300Z"
       }
     ]
   }
