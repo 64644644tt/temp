@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Shape of You",
+        "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+        "author": "Ed Sheeran",
+        "duration": "3:54",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T20:52:30.665Z"
+      },
+      {
         "title": "John Michael Howell - Fairy (Lyrics)",
         "url": "https://youtube.com/watch?v=jVDKbCslLQQ",
         "author": "Cakes & Eclairs",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:12:07.322Z"
-      },
-      {
-        "title": "Jaane Kyun",
-        "url": "https://open.spotify.com/track/6FB83HnxQKgbC9Vqmmsdz2",
-        "author": "Tanveer Evan",
-        "duration": "5:10",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T09:06:56.762Z"
       }
     ],
     "1560323297286029404": [
