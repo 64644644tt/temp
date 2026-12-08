@@ -407,6 +407,15 @@
         "duration": "3:49",
         "source": "spotify",
         "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T21:08:32.696Z"
+      },
+      {
+        "title": "Despacito",
+        "url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+        "author": "Luis Fonsi, Daddy Yankee",
+        "duration": "3:49",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T21:07:48.583Z"
       },
       {
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:26:17.227Z"
-      },
-      {
-        "title": "On The Floor",
-        "url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
-        "author": "Jennifer Lopez, Pitbull",
-        "duration": "4:45",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T09:21:31.845Z"
       }
     ],
     "1560323297286029404": [
