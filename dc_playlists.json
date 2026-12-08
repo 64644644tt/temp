@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "blue",
+        "url": "https://open.spotify.com/track/6W614n8yLUeS3zsZSeBwyq",
+        "author": "yung kai",
+        "duration": "3:34",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T21:02:55.374Z"
+      },
+      {
         "title": "STAY (with Justin Bieber)",
         "url": "https://open.spotify.com/track/567e29TDzLwZwfDuEpGTwo",
         "author": "The Kid LAROI, Justin Bieber",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:18:24.106Z"
-      },
-      {
-        "title": "Thunder",
-        "url": "https://open.spotify.com/track/2USlegnFJLrVLpoVfPimKB",
-        "author": "Gabry Ponte, LUM!X, Prezioso",
-        "duration": "2:40",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T09:15:43.711Z"
       }
     ],
     "1560323297286029404": [
