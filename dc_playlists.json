@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Attention",
+        "url": "https://open.spotify.com/track/5cF0dROlMOK5uNZtivgu50",
+        "author": "Charlie Puth",
+        "duration": "3:29",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T21:27:05.571Z"
+      },
+      {
         "title": "Galway Girl",
         "url": "https://open.spotify.com/track/0afhq8XCExXpqazXczTSve",
         "author": "Ed Sheeran",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-06T18:29:21.427Z"
-      },
-      {
-        "title": "Let Me Down Slowly",
-        "url": "https://open.spotify.com/track/2qxmye6gAegTMjLKEBoR3d",
-        "author": "Alec Benjamin",
-        "duration": "2:49",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-06T18:26:31.527Z"
       }
     ],
     "1560323297286029404": [
