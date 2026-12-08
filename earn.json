@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796689368,
+  "updated_at": 1796692573,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -168,6 +168,42 @@
           "last_error": "",
           "created_at": 1796661017,
           "updated_at": 1796688031
+        },
+        {
+          "id": "ce68c3708a",
+          "email": "arafat6021@oemails.com",
+          "password_enc": "gAAAAABrF1pdUgIrO1WZUtRuljs3pBFjLQXI58zeYP6ZCTeSZAnzYa2OgOSpRzOH3t-4d2wbW2qVvgAMWpkgZw8uSMCDZJd4dw==",
+          "access_token_enc": "gAAAAABrF1pdOHr9CEMsUjAf0zacD_isW-z2xP_z98znjT2FgheZkKsgt-UEVQHbzdazS3JbhFDv_HPN95zT2aDH1knF2WICQKQW08k-lsGStfpnnWYgcoUc1pQ4YeaPRuegOcP0oVK8kdggDv5uQQlk3e87MeGvF85tmN2TxZaWAk3P5Uk-7Gttl7nLWHDixCsLgOHoZ3hqbaJv9oBz8zZNy72NL0Ycjmd2XIdnipde-eZiEiwZhVnGwOePcA1jk9frlWYc3jR3vedfSRyn-Lqvz001CQsGBMwr-s9bTLCLnMzztCg2E1l7tGQ8NF3EkkYcsVVGHV_QJdIc5P7oWHjvvbyIFttSpzU3YeiuGO2BW8S5k7OYXM7MzzaaG8S5XkOjK8fwWJGWwFCka10hddoI9OR8mXZNKr_lMyjjEJbrOvjTzKfsePe8w_vlNaJqkE9jEIYoz8Zz9iweqH0sv1YbPsOhLJ_eTZtFLIRABRO2lCZfdlPj58bVsADUOyfoshmJhaxIo14l",
+          "refresh_token_enc": "gAAAAABrF1pd5aYvwTsu5TWVEVLmvDR8Gsk_hQr04fAUYP2DFdHnaU_oGFb7_fuYtdgfAOcv3FPAnBDBcS4bi6c1mV_OmXTon30ItY-HgxbI4xPt0yK7z_Nno8wrzyBxMj_PNVx6YTYb",
+          "access_expires_at": 1796706969210,
+          "backend_uid": "ba_tkUxJJJNWTazSN5OP8Vyze",
+          "display_name": "Userc18a1004",
+          "username": "Userc18a1004",
+          "avatar_url": null,
+          "referral_code": "MANARZWF",
+          "coins": 60,
+          "total_earned": 60,
+          "streak": 0,
+          "level": 1,
+          "health": "excellent",
+          "is_vip": false,
+          "streak_freezes": 1,
+          "auto_claim": true,
+          "next_daily_ms": 0,
+          "next_spin_ms": 0,
+          "next_sponsor_claim_ms": 0,
+          "next_sponsor_submit_ms": 0,
+          "socials_done": {
+            "Discord": false,
+            "Instagram": false,
+            "TikTok": false,
+            "Facebook": false
+          },
+          "redeemed_codes": [],
+          "last_claim_at": 0,
+          "last_error": "",
+          "created_at": 1796692573,
+          "updated_at": 1796692573
         }
       ],
       "auto_redeem_codes": true,
