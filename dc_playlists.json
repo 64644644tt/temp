@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Shape of You",
+        "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+        "author": "Ed Sheeran",
+        "duration": "3:54",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T21:07:02.570Z"
+      },
+      {
         "title": "Sahiba",
         "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
         "author": "Aditya Rikhari",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:21:01.757Z"
-      },
-      {
-        "title": "Pixels",
-        "url": "https://open.spotify.com/track/3v7zc6ODucJa3WlrZnROKf",
-        "author": "brianjcb",
-        "duration": "2:00",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T09:19:01.507Z"
       }
     ],
     "1560323297286029404": [
