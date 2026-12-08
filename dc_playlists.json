@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Despacito",
+        "url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+        "author": "Luis Fonsi, Daddy Yankee",
+        "duration": "3:49",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-08T20:56:25.168Z"
+      },
+      {
         "title": "Shape of You",
         "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
         "author": "Ed Sheeran",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-03T09:12:44.036Z"
-      },
-      {
-        "title": "Faded",
-        "url": "https://open.spotify.com/track/698ItKASDavgwZ3WjaWjtz",
-        "author": "Alan Walker",
-        "duration": "3:32",
-        "source": "spotify",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-03T09:12:07.322Z"
       }
     ],
     "1560323297286029404": [
