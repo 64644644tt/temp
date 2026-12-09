@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Suzume",
+        "url": "https://open.spotify.com/track/1n1y2kFPISpF9WGD3JaFo5",
+        "author": "RADWIMPS, Toaka",
+        "duration": "3:59",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-09T17:09:22.222Z"
+      },
+      {
         "title": "blue",
         "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
         "author": "yung kai",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T10:15:00.476Z"
-      },
-      {
-        "title": "Tsamhi fiya la la",
-        "url": "https://open.spotify.com/track/5rssBIw1ci9Mea1wPEGF9q",
-        "author": "Boua, Lydia",
-        "duration": "4:04",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T10:10:22.220Z"
       }
     ]
   }
