@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796812321,
+  "updated_at": 1796812632,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -90,45 +90,6 @@
           "last_error": "",
           "created_at": 1796364872,
           "updated_at": 1796797557
-        },
-        {
-          "id": "ad02a64f6d",
-          "email": "arafatx604@gmail.com",
-          "password_enc": "gAAAAABrFONg3SSVAbz5Quq-QKFp4u-U6vvdP0pLElh0adSLEst58-vZHLX60iP4jEpl2z16rcodyMWcmDHSjiYGrIDrIGMNBg==",
-          "access_token_enc": "gAAAAABrGS3h3rYCmkuddRf48iFa0doaoUdhjgkqDL_QJqS17zrqJ4pKsD96yJucPHxgyrdpqNvf25xE5Ejq0T-mQ2y96JmsnUcmp_NnJaRjteaZwadPxXmP1gsMSMFk_HOj6CezIZaxKXlI3XpQTAhi78Ncajn3bCd8dLC8ENzNxKqz5QlGE8y7B4PBoCqNZ1WdxhBJ8P6LvvW4X7CtAstHOVuBHZZU8Cyr6ZPB-y77f8tI8PSPBR63458CkUEiyK4lxN4HwjsITm-TGmcKXnqEhf8a04a9ATxyz4qQ2YVHsvPx5mcILGa9iAWCIyIQfhQqmqmyc3UrzCBHjnnPHx_2K__JiHEUV3lPQtabJE6MwOSdkTCAlCOZmC5l5eHD0av9z6uWF-D5zRBDGFSrFBbfSkptNDPRBdDV3ZaIScyC44ZMVKEv3sOBUJOG3crMOypmQnPgo_qQdxOVo5XihXhihIqKBQS_KIfXSCEvE2Y2ReZTGTYFNy6h0Xun7X3JZptwQpy2jVB9",
-          "refresh_token_enc": "gAAAAABrGS3hFKhAAEoS52-vyK--Gtv89w9bDAsxnvNCj91afrWVlpctu1hY7n-qKMp4m5z1gzum8lLCa9E1_5jYlYiIr1DQaYTqKeTGAaOrS1KXzRIYZXjEax2WIdx1hOnD7Q5t4gbz",
-          "access_expires_at": 1796826652448,
-          "backend_uid": "ba_cL11RyCLCj9442HIdxj4Ov",
-          "display_name": "Usera3c1d5e0",
-          "username": "Usera3c1d5e0",
-          "avatar_url": null,
-          "referral_code": "XQZRSG7T",
-          "coins": 1100,
-          "total_earned": 935,
-          "streak": 4,
-          "level": 1,
-          "health": "excellent",
-          "is_vip": false,
-          "streak_freezes": 1,
-          "auto_claim": true,
-          "next_daily_ms": 1796876623921,
-          "next_spin_ms": 1796860800000,
-          "next_sponsor_claim_ms": 1796833857285,
-          "next_sponsor_submit_ms": 0,
-          "socials_done": {
-            "Discord": true,
-            "Instagram": true,
-            "TikTok": true,
-            "Facebook": true
-          },
-          "redeemed_codes": [
-            "RBXBACK26",
-            "RBX7777"
-          ],
-          "last_claim_at": 1796812257,
-          "last_error": "",
-          "created_at": 1796531040,
-          "updated_at": 1796812257
         },
         {
           "id": "b308b07e5e",
