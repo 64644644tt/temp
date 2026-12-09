@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796833877,
+  "updated_at": 1796833942,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -113,7 +113,7 @@
           "auto_claim": true,
           "next_daily_ms": 1796920272607,
           "next_spin_ms": 1796860800000,
-          "next_sponsor_claim_ms": 1796833921253,
+          "next_sponsor_claim_ms": 1796855542971,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
             "Discord": true,
@@ -125,10 +125,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796833877,
+          "last_claim_at": 1796833942,
           "last_error": "",
           "created_at": 1796661017,
-          "updated_at": 1796833877
+          "updated_at": 1796833942
         },
         {
           "id": "ce68c3708a",
