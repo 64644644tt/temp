@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "blue",
+        "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
+        "author": "yung kai",
+        "duration": "3:34",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-09T17:05:30.995Z"
+      },
+      {
         "title": "落泪dj-(康熙/TOYOKI)我真的特别爱你 为什么你会流泪!「月薪喵手势舞」",
         "url": "https://www.youtube.com/watch?v=09a3yaXl_Qw",
         "author": "Quywy",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T10:10:22.220Z"
-      },
-      {
-        "title": "Sou Favela",
-        "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
-        "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
-        "duration": "3:30",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T10:06:51.800Z"
       }
     ]
   }
