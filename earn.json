@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796798226,
+  "updated_at": 1796800766,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -173,9 +173,9 @@
           "id": "ce68c3708a",
           "email": "arafat6021@oemails.com",
           "password_enc": "gAAAAABrF1pdUgIrO1WZUtRuljs3pBFjLQXI58zeYP6ZCTeSZAnzYa2OgOSpRzOH3t-4d2wbW2qVvgAMWpkgZw8uSMCDZJd4dw==",
-          "access_token_enc": "gAAAAABrGJoe5cyClpkm7Kg3oXf8_bNTH4ATqGtAmsbg787bW0nxu-T3QU8Jg98NVvWkGs72_xhTeKKo_ZRIyoRt2zWwO9Je5pMjjMCEBoDj7TDd0CMDMA43yx0dgTxctzv4E00zI3yaACYIAVHgxJOa8TcUzRHuUfsZF6FQzQBqxUd_s_RcJkM9HEImoN4SWLN0dYayVWm8cF3YCXJ-jb8jMw3niKFqtxl0mZM5CVt4LVEiJGfIH4Z2SQoxSoEpv6EOyYb1vQt8YiM7rfhTQdYNgy5hF_DBYVTWakH5Avf0ieXpP55hjuOIS7g0JRtBVL1EZBleS9jzhx2WRfu_dPTLQnW1RYIc9c3f6bjjANU9f9uiDgZT3EJejlM7hkxHY1Z_NuRX-X4yFV76DxU5zT6QX9uQO-c1kM3T6z842ofWJUc1l85UO9nTlZQnv653l6yMuCFVqOLkGvRZFz1BsL7D-BbmCVy_DYKISvGrX76BO0YsCZqFwlHUCimhEvmZ-f_sY-K2FeRy",
-          "refresh_token_enc": "gAAAAABrGJoegl5-Ml5SbExUmWfM5CxrDMMaTTnJsx8Kr36v1TCrGvcOXNxaC_RsZuoCHsr5yUQjTut717sMS_nAEppxjvIsMuc24ALexnp61xU0yKzwu9F0p5qq-Qd9b296A8MEUqET",
-          "access_expires_at": 1796788825772,
+          "access_token_enc": "gAAAAABrGQD-NlgombSZD9fzsvdFhnshOM1pnJxRfRd6M0MCyQeGOqbSDN5Bic2OH3xKyEJQz8xSTMK4cbRaVSaWkltk4NKGsoakvBBFE1_VfNlfDyUV2l_ZcO1lUig4TT9bPEAeSbeBRRVMk-PwMnYJYWcxBF1Bn0JirvrxUyZRJxZpeExzxM1j75pFsgbj0QYMXiUqumD_uQ0AWOfGXcW-633a6_4ghJOf_XCx4QiY4UyQ9C30lh7bXQseMgvW2SYs2jsj8TKhQ6emSM4IqqObetBUyW4vOQgtzYS6ORGQ_vklotHiFDFV48YkoJ7_OVxDF7pn7iM9nBsrvvZHWu50-8NvtJMmMfAVs-7hsddFxr_o_6rePUdIwy4DK3qpN9JNjCzu_rEohoIGNLbT3fetVZva9k3KZeY_J4UJDUWNlh5MudrSmFK52J6awb5jm6PookDQ3eET1_wvW6spGX5xij8hxt8IdE-c4sIgjTfQyrnKb9u6h-x-H7QcCFxq4o4rq2y4euj1",
+          "refresh_token_enc": "gAAAAABrGQD-y5A7TKqzNgS2H-cwkRm1WI0C0XVum7osXV0Gb7A7o8_8JCb0lO6N5acq0i78SDWN34eDj-SsWXBrQie3Usa87Cn8-87C9KNW13_B9dYOiaRLfbyKR3efUvfdXOLVCLt2",
+          "access_expires_at": 1796815161618,
           "backend_uid": "ba_tkUxJJJNWTazSN5OP8Vyze",
           "display_name": "Userc18a1004",
           "username": "Userc18a1004",
@@ -191,7 +191,7 @@
           "auto_claim": true,
           "next_daily_ms": 1796865428030,
           "next_spin_ms": 1796860800000,
-          "next_sponsor_claim_ms": 1796800757896,
+          "next_sponsor_claim_ms": 1796822366348,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
             "Discord": true,
@@ -203,10 +203,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796779157,
+          "last_claim_at": 1796800766,
           "last_error": "",
           "created_at": 1796692573,
-          "updated_at": 1796779157
+          "updated_at": 1796800766
         }
       ],
       "auto_redeem_codes": true,
