@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Suzume",
+        "url": "https://open.spotify.com/track/1n1y2kFPISpF9WGD3JaFo5",
+        "author": "RADWIMPS, Toaka",
+        "duration": "3:59",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-10T10:03:16.135Z"
+      },
+      {
         "title": "blue",
         "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
         "author": "yung kai",
@@ -842,15 +851,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-05T13:28:11.057Z"
-      },
-      {
-        "title": "Right Now (Na Na Na)",
-        "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
-        "author": "Akon",
-        "duration": "4:01",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-05T10:16:58.533Z"
       }
     ]
   }
