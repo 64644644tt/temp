@@ -634,6 +634,15 @@
         "duration": "6:42",
         "source": "youtube",
         "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-10T17:28:56.696Z"
+      },
+      {
+        "title": "Tare galliyan | slowed+reverb | use earphone",
+        "url": "https://www.youtube.com/watch?v=H3Ff9r39JTA",
+        "author": "99remix",
+        "duration": "6:42",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-10T17:28:55.803Z"
       },
       {
@@ -842,15 +851,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-07T17:00:50.492Z"
-      },
-      {
-        "title": "Barsaat - Banjaare (Official music)                  #bairan #banjaare",
-        "url": "https://www.youtube.com/watch?v=6UfePBXr8A0",
-        "author": "s.a.w.a.n__45",
-        "duration": "2:46",
-        "source": "youtube",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-07T15:52:58.896Z"
       }
     ]
   }
