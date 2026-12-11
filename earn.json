@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796950797,
+  "updated_at": 1796951888,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -142,15 +142,15 @@
           "username": "Userc18a1004",
           "avatar_url": null,
           "referral_code": "MANARZWF",
-          "coins": 880,
-          "total_earned": 800,
-          "streak": 3,
+          "coins": 935,
+          "total_earned": 855,
+          "streak": 4,
           "level": 1,
           "health": "attention",
           "is_vip": false,
           "streak_freezes": 1,
           "auto_claim": true,
-          "next_daily_ms": 1796951837301,
+          "next_daily_ms": 1797038281594,
           "next_spin_ms": 1797033600000,
           "next_sponsor_claim_ms": 1796952113141,
           "next_sponsor_submit_ms": 0,
@@ -164,10 +164,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1796947226,
+          "last_claim_at": 1796951888,
           "last_error": "",
           "created_at": 1796692573,
-          "updated_at": 1796947226
+          "updated_at": 1796951888
         }
       ],
       "auto_redeem_codes": true,
