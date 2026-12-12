@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797033677,
+  "updated_at": 1797033681,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -64,7 +64,7 @@
           "username": "Userad1663b2",
           "avatar_url": null,
           "referral_code": "CHZ3E6FK",
-          "coins": 1400,
+          "coins": 1450,
           "total_earned": 1180,
           "streak": 8,
           "level": 2,
@@ -73,7 +73,7 @@
           "streak_freezes": 2,
           "auto_claim": true,
           "next_daily_ms": 1797056317489,
-          "next_spin_ms": 1797033600000,
+          "next_spin_ms": 1797120000000,
           "next_sponsor_claim_ms": 1797035413184,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
@@ -86,10 +86,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1797033605,
+          "last_claim_at": 1797033681,
           "last_error": "",
           "created_at": 1796364872,
-          "updated_at": 1797033605
+          "updated_at": 1797033681
         },
         {
           "id": "b308b07e5e",
