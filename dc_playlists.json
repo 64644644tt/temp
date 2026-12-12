@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Perfect",
+        "url": "https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v",
+        "author": "Ed Sheeran",
+        "duration": "4:23",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-12T21:06:02.720Z"
+      },
+      {
         "title": "I Wanna Be Yours",
         "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
         "author": "Arctic Monkeys",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T21:40:59.660Z"
-      },
-      {
-        "title": "No Lie",
-        "url": "https://open.spotify.com/track/48QmG1dfvMuYLxMPt7KSRA",
-        "author": "Sean Paul, Dua Lipa",
-        "duration": "3:41",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-08T21:37:17.808Z"
       }
     ],
     "1560323297286029404": [
