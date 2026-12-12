@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "blue",
+        "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
+        "author": "yung kai",
+        "duration": "3:34",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-12T20:39:37.268Z"
+      },
+      {
         "title": "love nwantiti (ah ah ah)",
         "url": "https://open.spotify.com/track/2Xr1dTzJee307rmrkt8c0g",
         "author": "CKay",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T21:16:28.585Z"
-      },
-      {
-        "title": "Shawn Mendes, Camila Cabello - Señorita",
-        "url": "https://youtube.com/watch?v=Pkh8UtuejGw",
-        "author": "Shawn Mendes",
-        "duration": "3:26",
-        "source": "youtube",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-08T21:10:41.204Z"
       }
     ],
     "1560323297286029404": [
