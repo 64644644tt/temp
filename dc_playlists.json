@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Tsamhi fiya la la",
+        "url": "https://open.spotify.com/track/5rssBIw1ci9Mea1wPEGF9q",
+        "author": "Boua, Lydia",
+        "duration": "4:04",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T09:45:24.523Z"
+      },
+      {
         "title": "Sou Favela",
         "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
         "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T08:33:27.467Z"
-      },
-      {
-        "title": "Bolona",
-        "url": "https://open.spotify.com/track/1oe0ETkh2FjAQfYOMvvNdH",
-        "author": "Munna Islam, TMSakib",
-        "duration": "4:04",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T08:29:22.883Z"
       }
     ]
   }
