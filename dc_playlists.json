@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Elliot James Reay - I Think They Call This Love (Official Music Video)",
+        "url": "https://youtube.com/watch?v=e1mOmdykmwI",
+        "author": "Elliot James Reay",
+        "duration": "3:14",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T06:31:52.079Z"
+      },
+      {
         "title": "Tare galliyan | slowed+reverb | use earphone",
         "url": "https://www.youtube.com/watch?v=H3Ff9r39JTA",
         "author": "99remix",
@@ -842,15 +851,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-07T17:17:40.679Z"
-      },
-      {
-        "title": "Labon Ko (Slowed + Reverb) | KK | Zesan Rahaman",
-        "url": "https://www.youtube.com/watch?v=RkJeVN3Ecbg",
-        "author": "Zesan Rahaman",
-        "duration": "6:35",
-        "source": "youtube",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-07T17:11:01.234Z"
       }
     ]
   }
