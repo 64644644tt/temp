@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "take me in your arms",
+        "url": "https://open.spotify.com/track/5PpXRxXARzwbsQscABhhDz",
+        "author": "Sad Pilot",
+        "duration": "1:49",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T09:38:02.627Z"
+      },
+      {
         "title": "Udi Udi",
         "url": "https://open.spotify.com/track/4ROldgaRDDAI2VP8rWkjat",
         "author": "Aneesh, Sarkar, Hruday",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T08:23:58.740Z"
-      },
-      {
-        "title": "Kavkaz",
-        "url": "https://open.spotify.com/track/7yoqSltRmGVlJF34OdLyZG",
-        "author": "starly",
-        "duration": "2:31",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T08:21:26.843Z"
       }
     ]
   }
