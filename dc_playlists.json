@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "COOOK PARDON",
+        "url": "https://open.spotify.com/track/0P45YtqtAT6AkNDDX1lySE",
+        "author": "Lvbel C5, AKDO",
+        "duration": "1:32",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T08:40:52.853Z"
+      },
+      {
         "title": "I'll Do It - Slowed",
         "url": "https://open.spotify.com/track/3WFaJhHYAYIVVkBFFflaiJ",
         "author": "deprezz",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-10T10:19:53.727Z"
-      },
-      {
-        "title": "It's You",
-        "url": "https://open.spotify.com/track/3HHqVJHqwgkxWhOQ4MhLB6",
-        "author": "Ali Gatie",
-        "duration": "3:33",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-10T10:16:20.647Z"
       }
     ]
   }
