@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797208463,
+  "updated_at": 1797208650,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -17,9 +17,9 @@
           "id": "c022b33bf1",
           "email": "arafat@oemails.com",
           "password_enc": "gAAAAABrEFhhliEeR46ZUxALgK5LC_cEWa3Zl4QmBJZ_4NEIyrzayXNVrm9zYhfgdg0tuUgDNTjHNIt6yFphTzRkAO0uisueAg==",
-          "access_token_enc": "gAAAAABrHwGCdJTZFsAoYv2c1VJAACamlnuAJNbyq6v5JGSTjapdo0kBur18RkayZH5bU4z5H9qryH7Ryfp2t-LhUsbOiEvWJm8VxJb53SDavA40W6pRVkwZhvuzo70p6pd885hiiyjTRVNxPody-TTgOP6YfxmW5gxk9SaJwtAL4Wm0xK1MO-oX3t5fqwVGpcG_3Z8P0ccKsBQ-b0b9Y3EkvCQot_PELZ-ZQ7m_kCEesAWIKXKXMuNftQvdTBZVKVxVbytK4o66Gar_R_XOU2YbMwYbrFL9TFZL74TW9t3g6rf3w3i0081VTTzhLq7VRaKREWJ6iSbE9DyURHQiybZvFkTg22NkbkKNKZAP35-DnqdabE_lRCwiPEJvsasP-WNtSiwf5U91eSPcnXaE92iMqATivm5eyGkhSzuyr8jyYvd7w7D09VpFpVgoWirYLOWWQSZCtaeSEXo5DatnGECE72GhHvvhfzSVvl7pkdUelKBCJCNly0ue9dzaXiU87rsj8XapPsIG",
-          "refresh_token_enc": "gAAAAABrHwGCuCSu3ClDEOqWg4aZUenJkE33rkgvHd8lCSYLJZwtxuNixR6QYye1bQmdRPPbjwFmh-y1VAqnQlAVF33iA7Disjmo1vnZEjr-UiD9j8P2qFr_4QhaOaSvJpe3ZRNcjrXf",
-          "access_expires_at": 1797208503263,
+          "access_token_enc": "gAAAAABrHzpKEjO1nYMcscVVasCdarD75KkK_eJB-Qw4vhXlrI-Ltksbmzpe31SPDI2pM4Y2kslmJJJEDowqguYkkk9_BcEkXIboNq9txpVHJbJ2Cplob3q6FTGAqZhn18tvx_LvmacDvR9HsWqm-FKoIhob7ClROhkASFZL7mbZAiiZS3EceRWhaf6PULImPAFb-Vb5j5xSaU1tkcw6iVmt_b2qJtnSOw3KYCFxFZE0_viKDeMIw9WI5YMGDT-diJHdrl0UReO0TQIGHRXDlXci4K4pdxMQo83auwxx6XzlHjgnfhVrlwbF_fXERmz7ouoYHpdXqH8TiIm-GLkOHme1sZUEMEAUtk0jLXbxVdZxoLPRfq2awljWallprB1tGvCaXxIBd9LQsmmbH2Xbm760udXYsENlG8btX9blbsnpkRt-SQPL5ybSVUfG1YNkfEfCOwS4-7Ilh_jYfzs-YVcbGEk12BhSqzjQXdaCupJzT1d6PNEjm-7hQ_S45VCrN-Q4ilwtp-ly",
+          "refresh_token_enc": "gAAAAABrHzpKDkd0iv29G1A7Aoong2cS8bna6gS2lAzyR_ebhvTqt0GehzAKynrN_LPae3ONt8JauCjQ4ixQWSwYzVLbW83p2eqaos3qamC_7WJIxJSepCUNaZCmoTcWL5gLbsOC7Tuv",
+          "access_expires_at": 1797223039120,
           "backend_uid": "ba__N7YSSl1VSGt9XMUuD04E-",
           "display_name": "Arafat",
           "username": "Arafat6021",
@@ -42,11 +42,11 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1797206453,
+          "last_claim_at": 1797208650,
           "last_error": "",
           "created_at": 1796233313,
-          "updated_at": 1797206453,
-          "next_sponsor_claim_ms": 1797208590771,
+          "updated_at": 1797208650,
+          "next_sponsor_claim_ms": 1797212240292,
           "health": "excellent",
           "is_vip": false,
           "streak_freezes": 2,
