@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Elefante",
+        "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
+        "author": "NK",
+        "duration": "2:42",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T08:48:46.683Z"
+      },
+      {
         "title": "Hey Daddy - Daddy's Home TikTok Remix",
         "url": "https://open.spotify.com/track/3U1m5QboYQRCNgySwPHTyy",
         "author": "dreamsoda",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-10T10:34:38.089Z"
-      },
-      {
-        "title": "Bring Me Back - Sped Up",
-        "url": "https://open.spotify.com/track/1n3TsY2SVQR2MaFxMsq68i",
-        "author": "Miles Away, Miles Away VIP, Claire Ridgely",
-        "duration": "3:12",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-10T10:31:24.049Z"
       }
     ]
   }
