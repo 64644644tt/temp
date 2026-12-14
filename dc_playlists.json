@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "YouTube Audio",
+        "url": "https://www.youtube.com/watch?v=J4icjQMjm8k",
+        "author": "YouTube",
+        "duration": "N/A",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-14T17:22:33.111Z"
+      },
+      {
         "title": "Tumse Mohabbat Hai - JalRaj | Safar | Latest hindi song 2020 original",
         "url": "https://www.youtube.com/watch?v=ClRjTtga8rg",
         "author": "JalRaj",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T08:51:29.315Z"
-      },
-      {
-        "title": "Elefante",
-        "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
-        "author": "NK",
-        "duration": "2:42",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T08:48:46.683Z"
       }
     ]
   }
