@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Atif Aslam - Tu Chahiye (Lyrics) | Bajrangi Bhaijaan |",
+        "url": "https://www.youtube.com/watch?v=17AOibfzM4I",
+        "author": "D-Muze India",
+        "duration": "4:33",
+        "source": "youtube",
+        "requester": "<@566178362326777856>",
+        "playedAt": "2026-12-15T14:10:36.480Z"
+      },
+      {
         "title": "YouTube Audio",
         "url": "https://www.youtube.com/watch?v=J4icjQMjm8k",
         "author": "YouTube",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T08:55:14.068Z"
-      },
-      {
-        "title": "Hey Daddy (Daddy's Home)",
-        "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
-        "author": "USHER",
-        "duration": "3:44",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T08:51:29.315Z"
       }
     ]
   }
