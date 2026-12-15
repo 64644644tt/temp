@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797374610,
+  "updated_at": 1797375885,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -42,11 +42,11 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1797372251,
+          "last_claim_at": 1797375885,
           "last_error": "",
           "created_at": 1796233313,
-          "updated_at": 1797372251,
-          "next_sponsor_claim_ms": 1797375838877,
+          "updated_at": 1797375885,
+          "next_sponsor_claim_ms": 1797379473119,
           "health": "excellent",
           "is_vip": false,
           "streak_freezes": 2,
