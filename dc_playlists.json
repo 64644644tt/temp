@@ -407,6 +407,15 @@
         "duration": "2:52",
         "source": "youtube",
         "requester": "<@1551265279932112932>",
+        "playedAt": "2026-12-17T08:59:18.998Z"
+      },
+      {
+        "title": "Koi Naa | Bhool Chuk Maaf | Rajkummar Rao, Wamiqa Gabbi | Tanishk, Irshad, Shreya, Harnoor, Gifty",
+        "url": "https://youtube.com/watch?v=jdqUfW21vAY",
+        "author": "Sony Music India",
+        "duration": "2:52",
+        "source": "youtube",
+        "requester": "<@1551265279932112932>",
         "playedAt": "2026-12-17T08:58:25.418Z"
       },
       {
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-08T21:56:55.233Z"
-      },
-      {
-        "title": "Starboy",
-        "url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
-        "author": "The Weeknd, Daft Punk",
-        "duration": "3:50",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-08T21:53:04.316Z"
       }
     ],
     "1560323297286029404": [
