@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Shibu, Hasan Raheem & Umair - 10 E 10 (Official Lyrics Video) | #freshsound",
+        "url": "https://www.youtube.com/watch?v=ZiRRCrju_jE",
+        "author": "YouTube",
+        "duration": "3:10",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-18T12:54:10.755Z"
+      },
+      {
         "title": "Bondhurey | Muza | Adib | Ridy Sheikh | Siam Ahmed (Official Music Video)",
         "url": "https://www.youtube.com/watch?v=Stfjpm4Y1yk",
         "author": "Qinetic Music",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T09:00:28.459Z"
-      },
-      {
-        "title": "Don't Copy My Flow",
-        "url": "https://open.spotify.com/track/44HTE9IdjUk01DEAp54amH",
-        "author": "фрози, Mwizz, George Kipa",
-        "duration": "2:52",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T08:57:35.343Z"
       }
     ]
   }
