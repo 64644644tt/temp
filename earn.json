@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797681326,
+  "updated_at": 1797684411,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -56,9 +56,9 @@
           "id": "4482bc1964",
           "email": "arafatxfb602@gmail.com",
           "password_enc": "gAAAAABrElpIcGMNFWrWc9MrQIHdVt_MpBexsfkLM8Y2FPJIA3chCxSfChMjZ2xGVZJ86ylGJ11POZwq7LEaM9UlyaXCvAr1zg==",
-          "access_token_enc": "gAAAAABrJiKX0Wc6zQBiDSrCT0yqBmE30Wz2vM-WukQ1I65dwu6t6qb6lE_IpGAFWydOhCOhQR_Ix5_wJ1oD3tLrSbwkPj57cD6HE5oQ9h-cYy9k_ulN_RCryXBV_uTpFg90lwoaSewa8KdJCqtOh2PQKmb3SoYQWLJTIDDzIiMWt4pltBP12QtMZPjz6Ke4weAxXWDwdpLLVjUwz6AVNb1G6LJB2uzYeWklEcTgj1nkwNPE9lzSYy7U3wQVpTquFzBdaMQIyrY0AiKYNS5nHDyXEOj9L66_gL2MKJ4IrJqsnCZ_6SFkbG1-mAtvfF0XOlW0nwRhngOnmWQNLk_Yy7Gy1TP_V10z8BqjnmXaamRS8zsbjl12-ad9OFDxbLpRuk2M6z6NtXyXZmHi8fXrW_asXMlXjSQJaegtgw2nxnlE3Z6tu7OipB2ITuUfqG6UrLQBN3H_U9WqQ0HVFfgU9lSpa8htEUHuQB8XeBS5LZ5xhIAMor1qbZHtNz2X6YPAulAVe8bzlqp_aI-rnTsWkw_JwLK09bBTpVPn7OJK8CK4kpMjkEFYrNU=",
-          "refresh_token_enc": "gAAAAABrJiKXwkRJfPXACOYmpKYQERUbKLatto9T-oguHx-w-vrtmFqFXVq7OyP_ED-5zGkYsfPSqHZYXFSVEiUUYuyF2LObpC0rFQiqKvmm7uttDk6cXT5z1KeETjLgP1tBo0M8kjWw",
-          "access_expires_at": 1797675722157,
+          "access_token_enc": "gAAAAABrJny7cmf1AKbZeBaX159hmPTag0dQSiqQiIT94XtdLZjSRd_zKjCZYquMQU0DpBgKHY5IkKCUSKYuFV7ZCTTR9AKXI8VvxtvLa27PjNWqPzb2UnAxpv1jG4tBGP_AhLvtQSy5sgCPZV4_-mBmb2KnIp9ZSsLo1hpuEBaCHdSS3A89eKzOeobXPex4etBMtq8HZfuOVurfS6lLjk9nEkniZy5P4E8X2tYbjHFY6sh4GOOV2tM7YKxTC3Mf1xqWuUFTQly5hqTzHZduN7htJoihmfmHRmWxWHLuKU3hlVZr52Tem3K4mJRrQU_MzVj6YRdGQrBuiS64n5-cdHXjeAITgWQ_uJVjCrbwKMm98Zgt2jMbXUzETws2W_km10Rqo2uuRhHggxdMvEsAZ5cFtMmb9wPydyMyGIFtdW1Ninj1ocKvb_NhcwFezfCCIPy72T-qjYqrIMt4AOvZ0b4Jt96tyEBIGlyADbS9s7eDcw7kgmE46QVJkfDRcnycFUGUOhYq8EvvxzEdsJ_xyQC2luAayJwaSOk4kN4zYhDqE1m4xmwDJfc=",
+          "refresh_token_enc": "gAAAAABrJny7d3mZT9M6_67WuvYaJBjzxw4MgZRIc5mJ1G4yVZXrL-d_cRiqw_Gtl2DAZsRLShCfN9n2GwuuHLkHW55qMiCMRYX2WvXDtVD3yvmOQXTDDJxBvVJklJ_ajb_JbsGxXpFQ",
+          "access_expires_at": 1797698798039,
           "backend_uid": "ba_EV_jmo9_HPmu1-jcxWkG2G",
           "display_name": "Userad1663b2",
           "username": "Userad1663b2",
@@ -74,7 +74,7 @@
           "auto_claim": true,
           "next_daily_ms": 1797747785678,
           "next_spin_ms": 1797724800000,
-          "next_sponsor_claim_ms": 1797684394412,
+          "next_sponsor_claim_ms": 1797706011837,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
             "Discord": true,
@@ -86,10 +86,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1797662794,
+          "last_claim_at": 1797684411,
           "last_error": "",
           "created_at": 1796364872,
-          "updated_at": 1797662794
+          "updated_at": 1797684411
         },
         {
           "id": "b308b07e5e",
