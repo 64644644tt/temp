@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797638431,
+  "updated_at": 1797638435,
   "global_codes": [
     "RBXBACK26",
     "RBX7777"
@@ -134,24 +134,24 @@
           "id": "ce68c3708a",
           "email": "arafat6021@oemails.com",
           "password_enc": "gAAAAABrF1pdUgIrO1WZUtRuljs3pBFjLQXI58zeYP6ZCTeSZAnzYa2OgOSpRzOH3t-4d2wbW2qVvgAMWpkgZw8uSMCDZJd4dw==",
-          "access_token_enc": "gAAAAABrJYuRc3nneyOQU3unWPokZFo9c52w2VYtgFzR7VqxMzudHZYNO0-op3opUgKWuK9UUiI0VcmqZ_mON_b0Zk6jPNODBc__UppThmenfHAzv-B4YUOIEu2nwMWXqwbOa152tBi0biSLArUsXLMY0UmoVY1-IzabJ54QZ9El6Hc75QerxCoX04-eiXMehGjZpDJIMgWiqtBP4hflPqIzcUp8gB-4rJHzn08cPSR8pDaNy1AQIqDaDmvPi3ze80zFzkMdRs3SgPrVrp7uOeeLBt9Tc0UbClQGxUp-Gh5lraZLo9pFwcqTc2s4NY6BwTuYxTO8XxVzpv9t1RZ6ipEP2SG6wVCEko_hN7LQTuN-bNlTMNGA5mzveH6tPYsLJocy94V4JbFZ3YlJlf07TuWpy60lpbxcszFLjwn4t22XeewJtXkuk75IlnLTZMV0vWvLAoF854PZiErzuTUk2XQYuKRC1GmhM4cPriweDvRr1TxmvvD4cu_6oBga6QxVhDOsqBcwXga5vk69enoB4MhwoYDQlC0jIio5bbgKZtKfCqXKNk2-rWw=",
-          "refresh_token_enc": "gAAAAABrJYuRdX6apiq1FPkXAzWKrKoh6-luMrlmFS9NWDtOy2e5K_oAfyzoTjVxGorKEgH4Er4FiUIqGqPCGg4mywvTNUdvFBS0CaY1a5ZC0xRDly-t64WCC9CiOupuQqmIl3bOBC8U",
-          "access_expires_at": 1797637059790,
+          "access_token_enc": "gAAAAABrJckjm6Mks-9I0Y2Y2yaQzhOjun6uhosbLvse-iKV2IpgFun2gCQ7suEvT_CWlR3jgoluX61C8479efiRs2IUrPPv51vK0m4yGb_LOI6R1olt1vIb12SFxZ3ni0jtgv_Khy2YWDNL4J5X0VIgdS5g4I_BWz6fxTLLvbWwxlCw0r0srHqc7nC4WqHMk-8rdp6bSDk7GVR5G03lSO7WZuap250IVbZRXuwj4DN9CpR823sVhWOvHpQUcz2J9-NX8u0xQFz4Tta-ZXW4gvhUQ39Fk9yi3mfVQ4ysENiBaBsHWGXcBd8JalLNstaIuQWv6ZsDL-LwCqrVcuIrovZYee9g7gEMPSiVQW_OH8EMtwuwY6qfP2z5tHf9DY37RToNu9pDaQUK587nCOzpe0qIKEGSZOSm1KowfmT3jDtTj7mnvr0Rq5C9712U-m00egXnBjIy4YO1YpkKWe8g2HDpYCsUvo4dDZNslrKjIhYR8m8JFqYs6qwJSToV7p_jUbPxrFWvFLId5kLhbg2uFN-ElTeg80Dn1C0-2cB8J5GVVuszc1ectkI=",
+          "refresh_token_enc": "gAAAAABrJckjzGaCf7LZd0zuzKfxhqlU4Xa-GTsm1WhbzqRWRuG2jqDGKIIwYkeMwrw7ozJIaTaQqseG1FufDBiQDkP-tJ7WNPrFSOrm1Jae_Zr-YqcfciUGoch-PEYqzWCnK0-ymKTw",
+          "access_expires_at": 1797652821614,
           "backend_uid": "ba_tkUxJJJNWTazSN5OP8Vyze",
           "display_name": "Userc18a1004",
           "username": "Userc18a1004",
           "avatar_url": null,
           "referral_code": "MANARZWF",
-          "coins": 1600,
+          "coins": 1625,
           "total_earned": 1305,
           "streak": 11,
           "level": 2,
-          "health": "excellent",
+          "health": "attention",
           "is_vip": false,
           "streak_freezes": 2,
           "auto_claim": true,
           "next_daily_ms": 1797643267837,
-          "next_spin_ms": 1797638400000,
+          "next_spin_ms": 1797724800000,
           "next_sponsor_claim_ms": 1797644273008,
           "next_sponsor_submit_ms": 0,
           "socials_done": {
@@ -164,10 +164,10 @@
             "RBXBACK26",
             "RBX7777"
           ],
-          "last_claim_at": 1797622673,
+          "last_claim_at": 1797638435,
           "last_error": "",
           "created_at": 1796692573,
-          "updated_at": 1797622673
+          "updated_at": 1797638435
         }
       ],
       "auto_redeem_codes": true,
