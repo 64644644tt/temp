@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "I Wanna Be Yours",
+        "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+        "author": "Arctic Monkeys",
+        "duration": "3:04",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-20T10:42:12.706Z"
+      },
+      {
         "title": "We Don't Talk Anymore (feat. Selena Gomez)",
         "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
         "author": "Charlie Puth, Selena Gomez",
@@ -615,15 +624,6 @@
         "source": "youtube",
         "requester": "<@1551265279932112932>",
         "playedAt": "2026-12-17T08:52:24.839Z"
-      },
-      {
-        "title": "JMSN - Love Me",
-        "url": "https://youtube.com/watch?v=YzXRZRiAs-8",
-        "author": "LatinHype",
-        "duration": "4:34",
-        "source": "youtube",
-        "requester": "<@1551265279932112932>",
-        "playedAt": "2026-12-16T16:24:56.214Z"
       }
     ],
     "1560323297286029404": [
