@@ -3,9 +3,19 @@
     "7326996884": {
       "telegramId": "7326996884",
       "activeAccountIndex": 0,
-      "accounts": [],
+      "accounts": [
+        {
+          "email": "Arafatxanime12@gmail.com",
+          "password": "Arafat999+",
+          "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJsb2dpblR5cGUiOiJsb2dpbiIsImxvZ2luSWQiOjIxMzQ4OTE0ODEzNzgxNzI5MjksInJuU3RyIjoiV1I0clNSNlphWkM0ekJWV2lUSExuOWVPRkhVM2c2ZTgifQ.UB-_dQbXLAKaNmPt9HPBepqtGzVitYK1vrUcyDu1Trs",
+          "deviceId": "0038fcbb-7cc9-4c3c-b044-1924a2e568e3",
+          "deviceName": "Gecko",
+          "addedAt": "2026-12-21T06:08:50.934Z",
+          "updatedAt": "2026-12-21T06:08:50.934Z"
+        }
+      ],
       "createdAt": "2026-11-18T08:05:12.964Z",
-      "lastSeenAt": "2026-11-26T03:05:10.593Z"
+      "lastSeenAt": "2026-12-21T06:08:50.934Z"
     },
     "6759335416": {
       "telegramId": "6759335416",
@@ -16,8 +26,8 @@
     }
   },
   "stats": {
-    "totalLogins": 10,
+    "totalLogins": 11,
     "totalClaims": 9,
-    "updatedAt": "2026-12-21T06:08:32.946Z"
+    "updatedAt": "2026-12-21T06:08:50.934Z"
   }
 }
