@@ -628,6 +628,15 @@
     ],
     "1560323297286029404": [
       {
+        "title": "Atif Aslam - Tu Chahiye (Lyrics) | Bajrangi Bhaijaan |",
+        "url": "https://www.youtube.com/watch?v=17AOibfzM4I",
+        "author": "D-Muze India",
+        "duration": "4:33",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-21T09:33:55.490Z"
+      },
+      {
         "title": "AASHIQUI 2 MASHUP FULL SONG | KIRAN KAMATH | BEST BOLLYWOOD MASHUPS",
         "url": "https://www.youtube.com/watch?v=izy2tV-Ssj8",
         "author": "T-Series",
@@ -842,15 +851,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-14T09:34:53.863Z"
-      },
-      {
-        "title": "Ela kè Leitada - Slowed",
-        "url": "https://open.spotify.com/track/14u5xfWkT6vn0pqSLLlBJK",
-        "author": "Prod.Nifour, Mc Gw, CACAU CHUU, Storys Funk",
-        "duration": "2:56",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-14T09:31:07.214Z"
       }
     ]
   }
