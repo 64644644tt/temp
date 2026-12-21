@@ -11,11 +11,16 @@
           "deviceId": "0038fcbb-7cc9-4c3c-b044-1924a2e568e3",
           "deviceName": "Gecko",
           "addedAt": "2026-12-21T06:08:50.934Z",
-          "updatedAt": "2026-12-21T06:08:50.934Z"
+          "updatedAt": "2026-12-21T06:08:51.490Z",
+          "userId": "2134891481378172929",
+          "userNo": "154320255819264",
+          "userNick": "Arafat Sarder",
+          "userIcon": "https://lh3.googleusercontent.com/a/ACg8ocIpvk5eg6vLu93Nulr_yYQbEUlgtpU8kzctRdE1hUpw-MxuNg=s96-c",
+          "createTime": "2026-12-21 05:59:28"
         }
       ],
       "createdAt": "2026-11-18T08:05:12.964Z",
-      "lastSeenAt": "2026-12-21T06:08:50.934Z"
+      "lastSeenAt": "2026-12-21T06:08:51.490Z"
     },
     "6759335416": {
       "telegramId": "6759335416",
@@ -28,6 +33,6 @@
   "stats": {
     "totalLogins": 11,
     "totalClaims": 9,
-    "updatedAt": "2026-12-21T06:08:50.934Z"
+    "updatedAt": "2026-12-21T06:08:51.490Z"
   }
 }
