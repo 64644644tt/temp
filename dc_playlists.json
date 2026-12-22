@@ -401,6 +401,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Fursat",
+        "url": "https://open.spotify.com/track/1pQS8KQd8fj2KRjnYBk0RD",
+        "author": "Arjun Kanungo, Mayur Puri",
+        "duration": "4:37",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-22T05:48:19.480Z"
+      },
+      {
         "title": "love nwantiti (feat. Dj Yo! & AX'EL) - Remix",
         "url": "https://open.spotify.com/track/4gvrJnKCKIPiacNsWVQwEU",
         "author": "CKay, Dj Yo!, AX'EL",
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-17T10:00:01.905Z"
-      },
-      {
-        "title": "We Don't Talk Anymore (feat. Selena Gomez)",
-        "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
-        "author": "Charlie Puth, Selena Gomez",
-        "duration": "3:38",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-17T09:56:24.076Z"
       }
     ],
     "1560323297286029404": [
