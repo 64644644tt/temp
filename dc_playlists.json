@@ -407,6 +407,15 @@
         "duration": "3:41",
         "source": "youtube",
         "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-22T06:06:08.872Z"
+      },
+      {
+        "title": "Sean Paul, Dua Lipa - No Lie",
+        "url": "https://youtube.com/watch?v=166tsC3RUcc",
+        "author": "LatinHype",
+        "duration": "3:41",
+        "source": "youtube",
+        "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-22T06:02:13.377Z"
       },
       {
@@ -615,15 +624,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-17T10:30:11.757Z"
-      },
-      {
-        "title": "Copines",
-        "url": "https://open.spotify.com/track/1Bhm5HNO1cq8olDbBmokyL",
-        "author": "Aya Nakamura",
-        "duration": "2:52",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-17T10:27:16.425Z"
       }
     ],
     "1560323297286029404": [
