@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Tu Chahiye",
+        "url": "https://open.spotify.com/track/3aaiAWCet6sbfOfLSn3g7i",
+        "author": "Pritam, Atif Aslam, Amitabh Bhattacharya",
+        "duration": "4:33",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-24T16:57:22.085Z"
+      },
+      {
         "title": "Maahi Ve",
         "url": "https://open.spotify.com/track/1sbW5E7w8tnqpYk0Frx8QG",
         "author": "A.R. Rahman",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:34:06.963Z"
-      },
-      {
-        "title": "Hey Daddy (Daddy's Home)",
-        "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
-        "author": "USHER",
-        "duration": "3:44",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T13:30:22.584Z"
       }
     ]
   }
