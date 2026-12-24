@@ -862,6 +862,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "My Ordinary Life",
+        "url": "https://open.spotify.com/track/6tMdpUXfT70TD6Eh3XfB1p",
+        "author": "The Living Tombstone",
+        "duration": "3:51",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-24T08:41:22.365Z"
+      },
+      {
         "title": "Attention",
         "url": "https://open.spotify.com/track/6pDVjCUA3B1vg9waKutAsv",
         "author": "The Weeknd",
@@ -1076,15 +1085,6 @@
         "source": "youtube",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-23T16:21:49.124Z"
-      },
-      {
-        "title": "Galway Girl",
-        "url": "https://open.spotify.com/track/0afhq8XCExXpqazXczTSve",
-        "author": "Ed Sheeran",
-        "duration": "2:51",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-23T12:31:17.245Z"
       }
     ]
   }
