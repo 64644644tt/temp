@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Hey Daddy (Daddy's Home)",
+        "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
+        "author": "USHER",
+        "duration": "3:44",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T13:30:22.584Z"
+      },
+      {
         "title": "Elefante",
         "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
         "author": "NK",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-24T08:20:29.954Z"
-      },
-      {
-        "title": "Night Changes",
-        "url": "https://open.spotify.com/track/5O2P9iiztwhomNh8xkR9lJ",
-        "author": "One Direction",
-        "duration": "3:47",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-24T08:16:43.177Z"
       }
     ]
   }
