@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Zouhair Bahaoui - DÉCAPOTABLE (EXCLUSIVE Music Video) | (زهير البهاوي - دكابوطابل (فيديو كليب حصري",
+        "url": "https://www.youtube.com/watch?v=Ph_tbASm31Y",
+        "author": "Zouhair Bahaoui | زهير بهاوي",
+        "duration": "4:10",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T19:46:54.317Z"
+      },
+      {
         "title": "Tout Donner - Guitar Remix (Slowed+Reverb)",
         "url": "https://www.youtube.com/watch?v=iIfT1cUn9N8",
         "author": "Foxify Music",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T14:04:39.610Z"
-      },
-      {
-        "title": "Habibi - slowed to perfection",
-        "url": "https://open.spotify.com/track/6jZZ35eFim69VAHrmCqmrl",
-        "author": "Luke Muzzic, TommyMuzzic",
-        "duration": "2:36",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T14:02:03.375Z"
       }
     ]
   }
