@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "GLAMOUR - Slowed",
+        "url": "https://open.spotify.com/track/0VvLvHqFYbviTXK9icYQec",
+        "author": "uniqe, nkeeei, ARTEM SHILOVETS, Wipo",
+        "duration": "3:27",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T13:41:14.394Z"
+      },
+      {
         "title": "MONTAGEM ALQUIMIA - SLOWED",
         "url": "https://open.spotify.com/track/0vmFuEhyHR8SbOhDFq021Y",
         "author": "h6itam, n7san7os, Mc Menor Do Alvorada",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-24T08:34:10.933Z"
-      },
-      {
-        "title": "Copines",
-        "url": "https://open.spotify.com/track/1Bhm5HNO1cq8olDbBmokyL",
-        "author": "Aya Nakamura",
-        "duration": "2:52",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-24T08:31:15.737Z"
       }
     ]
   }
