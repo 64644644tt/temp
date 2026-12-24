@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "O My Love | Amanush | Soham | Srabanti | Kunal Ganjawala | Shreya Ghoshal | Jeet Gannguli | SVF",
+        "url": "https://www.youtube.com/watch?v=k0w_Bapu8ac",
+        "author": "SVF",
+        "duration": "5:12",
+        "source": "youtube",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-24T16:38:15.324Z"
+      },
+      {
         "title": "Tor Ek Kothaye | Besh Korechi Prem Korechi | Koel | Jeet | Arijit Singh | Jeet Gannguli",
         "url": "https://www.youtube.com/watch?v=AbluPg_E14k",
         "author": "Surinder  Films",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:21:26.296Z"
-      },
-      {
-        "title": "Mala - Slowed",
-        "url": "https://open.spotify.com/track/69ApXUBwoP79KuaLkkINXI",
-        "author": "MysticDreamer, skippless",
-        "duration": "3:47",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T13:17:39.218Z"
       }
     ]
   }
