@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Right Now (Na Na Na)",
+        "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
+        "author": "Akon",
+        "duration": "4:01",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T14:22:28.522Z"
+      },
+      {
         "title": "Базовый минимум - Slow Version",
         "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
         "author": "SABI, MIA BOYKA",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:11:39.764Z"
-      },
-      {
-        "title": "ENMF (ULTRA)",
-        "url": "https://open.spotify.com/track/7gV4yvRe0p7lw38p5loqvh",
-        "author": "Jb no beat, Médio grave, KEVYANGYUE",
-        "duration": "1:20",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T13:10:58.582Z"
       }
     ]
   }
