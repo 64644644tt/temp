@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Maahi Ve",
+        "url": "https://open.spotify.com/track/1sbW5E7w8tnqpYk0Frx8QG",
+        "author": "A.R. Rahman",
+        "duration": "4:01",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-24T16:53:20.852Z"
+      },
+      {
         "title": "AASHIQUI 2 MASHUP FULL SONG | KIRAN KAMATH | BEST BOLLYWOOD MASHUPS",
         "url": "https://www.youtube.com/watch?v=izy2tV-Ssj8",
         "author": "T-Series",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:30:22.584Z"
-      },
-      {
-        "title": "Elefante",
-        "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
-        "author": "NK",
-        "duration": "2:42",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T13:27:40.118Z"
       }
     ]
   }
