@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "O Saathi Lyrical Video | Baaghi 2 | Tiger Shroff | Disha Patani | Arko | Ahmed Khan Sajid Nadiadwala",
+        "url": "https://www.youtube.com/watch?v=YuXLN23ZGQo",
+        "author": "T-Series",
+        "duration": "4:30",
+        "source": "youtube",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-24T16:43:26.971Z"
+      },
+      {
         "title": "O My Love | Amanush | Soham | Srabanti | Kunal Ganjawala | Shreya Ghoshal | Jeet Gannguli | SVF",
         "url": "https://www.youtube.com/watch?v=k0w_Bapu8ac",
         "author": "SVF",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:25:29.867Z"
-      },
-      {
-        "title": "Push The Feeling On - Mk Dub Revisited Edit",
-        "url": "https://open.spotify.com/track/1EWsVHU4FNAdtN4R8FETag",
-        "author": "Nightcrawlers, MK",
-        "duration": "4:03",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T13:21:26.296Z"
       }
     ]
   }
