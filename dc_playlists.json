@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Gangnam Style X Give Me Everything",
+        "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
+        "author": "Six Dior",
+        "duration": "3:02",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T13:52:03.862Z"
+      },
+      {
         "title": "Bad Boy - slowed to perfection",
         "url": "https://open.spotify.com/track/6oI1RI0BHTRjEmSiOiJkZd",
         "author": "Luke Muzzic",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-24T08:45:13.643Z"
-      },
-      {
-        "title": "My Ordinary Life",
-        "url": "https://open.spotify.com/track/6tMdpUXfT70TD6Eh3XfB1p",
-        "author": "The Living Tombstone",
-        "duration": "3:51",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-24T08:41:22.365Z"
       }
     ]
   }
