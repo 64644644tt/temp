@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Sou Favela",
+        "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
+        "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
+        "duration": "3:30",
+        "source": "spotify",
+        "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-24T14:11:14.889Z"
+      },
+      {
         "title": "Take Me In Your Arms (Slowed + Reverb)",
         "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
         "author": "Kawtar",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T13:02:02.700Z"
-      },
-      {
-        "title": "Con Calma",
-        "url": "https://open.spotify.com/track/5w9c2J52mkdntKOmRLeM2m",
-        "author": "Daddy Yankee, Snow",
-        "duration": "3:13",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T12:58:49.098Z"
       }
     ]
   }
