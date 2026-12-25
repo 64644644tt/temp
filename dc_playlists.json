@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Sou Favela",
+        "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
+        "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
+        "duration": "3:30",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T17:00:08.413Z"
+      },
+      {
         "title": "Take Me In Your Arms (Slowed + Reverb)",
         "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
         "author": "Kawtar",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T15:42:13.435Z"
-      },
-      {
-        "title": "Say My Name",
-        "url": "https://open.spotify.com/track/0YammaEkYSeo9vQYZ1OwS6",
-        "author": "David Guetta, Bebe Rexha, J Balvin",
-        "duration": "3:19",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T09:05:07.409Z"
       }
     ]
   }
