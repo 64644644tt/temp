@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Gangnam Style X Give Me Everything",
+        "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
+        "author": "Six Dior",
+        "duration": "3:02",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:43:07.273Z"
+      },
+      {
         "title": "Bad Boy - slowed to perfection",
         "url": "https://open.spotify.com/track/6oI1RI0BHTRjEmSiOiJkZd",
         "author": "Luke Muzzic",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:51:39.370Z"
-      },
-      {
-        "title": "Базовый минимум - Slow Version",
-        "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
-        "author": "SABI, MIA BOYKA",
-        "duration": "2:49",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:48:49.917Z"
       }
     ]
   }
