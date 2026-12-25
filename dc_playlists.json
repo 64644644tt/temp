@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Gangnam Style X Give Me Everything",
+        "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
+        "author": "Six Dior",
+        "duration": "3:02",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:24:06.051Z"
+      },
+      {
         "title": "Bad Boy - slowed to perfection",
         "url": "https://open.spotify.com/track/6oI1RI0BHTRjEmSiOiJkZd",
         "author": "Luke Muzzic",
@@ -1083,15 +1092,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T19:21:44.028Z"
-      },
-      {
-        "title": "Mon Boleche | Noor Jahaan | Video Song | Adrit | Puja | Imran | Kona | Savvy | Raj Chakraborty | SVF",
-        "url": "https://www.youtube.com/watch?v=MHD0929pXCw",
-        "author": "SVF",
-        "duration": "3:43",
-        "source": "youtube",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T19:17:53.234Z"
       }
     ]
   }
