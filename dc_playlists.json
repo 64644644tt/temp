@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Take Me In Your Arms (Slowed + Reverb)",
+        "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
+        "author": "Kawtar",
+        "duration": "1:48",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:58:20.122Z"
+      },
+      {
         "title": "Ela Ké Cavucadinha",
         "url": "https://open.spotify.com/track/0Dc5RPJbp5c6tFPLpzh56H",
         "author": "Gordinho Bolado, CACAU CHUU",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T09:05:07.409Z"
-      },
-      {
-        "title": "bye",
-        "url": "https://open.spotify.com/track/6b3Ewe7Sdi1Q4ULmwF7Yf5",
-        "author": "Altare",
-        "duration": "3:03",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T09:02:03.912Z"
       }
     ]
   }
