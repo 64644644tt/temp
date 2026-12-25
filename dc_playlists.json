@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "I'll Do It - Slowed Down Version",
+        "url": "https://open.spotify.com/track/1lAhLcq9nF1VUKUcEmGrEc",
+        "author": "Heidi Montag",
+        "duration": "3:58",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T15:42:13.435Z"
+      },
+      {
         "title": "Say My Name",
         "url": "https://open.spotify.com/track/0YammaEkYSeo9vQYZ1OwS6",
         "author": "David Guetta, Bebe Rexha, J Balvin",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T07:50:01.154Z"
-      },
-      {
-        "title": "COOOK PARDON",
-        "url": "https://open.spotify.com/track/0P45YtqtAT6AkNDDX1lySE",
-        "author": "Lvbel C5, AKDO",
-        "duration": "1:32",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T07:48:28.694Z"
       }
     ]
   }
