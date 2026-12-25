@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "GLAMOUR - Slowed",
+        "url": "https://open.spotify.com/track/0VvLvHqFYbviTXK9icYQec",
+        "author": "uniqe, nkeeei, ARTEM SHILOVETS, Wipo",
+        "duration": "3:27",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:32:20.489Z"
+      },
+      {
         "title": "MONTAGEM ALQUIMIA - SLOWED",
         "url": "https://open.spotify.com/track/0vmFuEhyHR8SbOhDFq021Y",
         "author": "h6itam, n7san7os, Mc Menor Do Alvorada",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:40:58.763Z"
-      },
-      {
-        "title": "Take Me In Your Arms (Slowed + Reverb)",
-        "url": "https://open.spotify.com/track/3NsD0vHZUgk0WyM4sTUc6q",
-        "author": "Kawtar",
-        "duration": "1:48",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:39:10.449Z"
       }
     ]
   }
