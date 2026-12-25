@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Ice On My Baby",
+        "url": "https://open.spotify.com/track/2DOzJWZCslTQFQPQf6hhhj",
+        "author": "Yung Bleu",
+        "duration": "3:38",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T15:46:11.684Z"
+      },
+      {
         "title": "I'll Do It - Slowed Down Version",
         "url": "https://open.spotify.com/track/1lAhLcq9nF1VUKUcEmGrEc",
         "author": "Heidi Montag",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T07:53:48.342Z"
-      },
-      {
-        "title": "Mala - Slowed",
-        "url": "https://open.spotify.com/track/69ApXUBwoP79KuaLkkINXI",
-        "author": "MysticDreamer, skippless",
-        "duration": "3:47",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T07:50:01.154Z"
       }
     ]
   }
