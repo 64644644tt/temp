@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Tsamhi fiya la la",
+        "url": "https://open.spotify.com/track/5rssBIw1ci9Mea1wPEGF9q",
+        "author": "Boua, Lydia",
+        "duration": "4:04",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T17:03:38.655Z"
+      },
+      {
         "title": "Sou Favela",
         "url": "https://open.spotify.com/track/4lEVoOnIybtRqi4knZwdPZ",
         "author": "MC Bruninho, Vitinho Ferrari, DG e Batidão Stronda",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T15:46:11.684Z"
-      },
-      {
-        "title": "I'll Do It - Slowed Down Version",
-        "url": "https://open.spotify.com/track/1lAhLcq9nF1VUKUcEmGrEc",
-        "author": "Heidi Montag",
-        "duration": "3:58",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T15:42:13.435Z"
       }
     ]
   }
