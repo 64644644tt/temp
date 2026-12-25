@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "bye",
+        "url": "https://open.spotify.com/track/6b3Ewe7Sdi1Q4ULmwF7Yf5",
+        "author": "Altare",
+        "duration": "3:03",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T09:02:03.912Z"
+      },
+      {
         "title": "Copines - Slowed",
         "url": "https://open.spotify.com/track/2FG4pGetrWadMQ495gNoL1",
         "author": "Sapphink, neonelle",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T07:44:01.786Z"
-      },
-      {
-        "title": "Bolona",
-        "url": "https://open.spotify.com/track/1oe0ETkh2FjAQfYOMvvNdH",
-        "author": "Munna Islam, TMSakib",
-        "duration": "4:04",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T07:39:11.717Z"
       }
     ]
   }
