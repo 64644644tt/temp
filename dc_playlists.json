@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Hey Daddy (Daddy's Home)",
+        "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
+        "author": "USHER",
+        "duration": "3:44",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:21:28.721Z"
+      },
+      {
         "title": "Elefante",
         "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
         "author": "NK",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:28:02.161Z"
-      },
-      {
-        "title": "Gangnam Style X Give Me Everything",
-        "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
-        "author": "Six Dior",
-        "duration": "3:02",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:24:06.051Z"
       }
     ]
   }
