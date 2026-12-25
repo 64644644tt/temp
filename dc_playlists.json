@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Right Now (Na Na Na)",
+        "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
+        "author": "Akon",
+        "duration": "4:01",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:51:39.370Z"
+      },
+      {
         "title": "Базовый минимум - Slow Version",
         "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
         "author": "SABI, MIA BOYKA",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T07:33:48.283Z"
-      },
-      {
-        "title": "Kavkaz",
-        "url": "https://open.spotify.com/track/7yoqSltRmGVlJF34OdLyZG",
-        "author": "starly",
-        "duration": "2:31",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T07:31:16.366Z"
       }
     ]
   }
