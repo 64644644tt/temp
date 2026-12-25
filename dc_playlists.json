@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Базовый минимум - Slow Version",
+        "url": "https://open.spotify.com/track/31P22cIIu8oVy5tQX00x3S",
+        "author": "SABI, MIA BOYKA",
+        "duration": "2:49",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T17:08:07.558Z"
+      },
+      {
         "title": "Tsamhi fiya la la",
         "url": "https://open.spotify.com/track/5rssBIw1ci9Mea1wPEGF9q",
         "author": "Boua, Lydia",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T15:49:49.818Z"
-      },
-      {
-        "title": "Ice On My Baby",
-        "url": "https://open.spotify.com/track/2DOzJWZCslTQFQPQf6hhhj",
-        "author": "Yung Bleu",
-        "duration": "3:38",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T15:46:11.684Z"
       }
     ]
   }
