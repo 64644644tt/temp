@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "GLAMOUR - Slowed",
+        "url": "https://open.spotify.com/track/0VvLvHqFYbviTXK9icYQec",
+        "author": "uniqe, nkeeei, ARTEM SHILOVETS, Wipo",
+        "duration": "3:27",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:13:36.224Z"
+      },
+      {
         "title": "MONTAGEM ALQUIMIA - SLOWED",
         "url": "https://open.spotify.com/track/0vmFuEhyHR8SbOhDFq021Y",
         "author": "h6itam, n7san7os, Mc Menor Do Alvorada",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-24T17:06:12.589Z"
-      },
-      {
-        "title": "I Love You",
-        "url": "https://open.spotify.com/track/5bHDGWyIFML1LYXZWTD5MF",
-        "author": "Pritam, Ash King, Clinton Cerejo",
-        "duration": "4:17",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-24T17:01:55.220Z"
       }
     ]
   }
