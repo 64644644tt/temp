@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Ela Ké Cavucadinha",
+        "url": "https://open.spotify.com/track/0Dc5RPJbp5c6tFPLpzh56H",
+        "author": "Gordinho Bolado, CACAU CHUU",
+        "duration": "2:19",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:55:12.647Z"
+      },
+      {
         "title": "Habibi - slowed to perfection",
         "url": "https://open.spotify.com/track/6jZZ35eFim69VAHrmCqmrl",
         "author": "Luke Muzzic, TommyMuzzic",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T09:02:03.912Z"
-      },
-      {
-        "title": "Copines - Slowed",
-        "url": "https://open.spotify.com/track/2FG4pGetrWadMQ495gNoL1",
-        "author": "Sapphink, neonelle",
-        "duration": "3:08",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:58:55.475Z"
       }
     ]
   }
