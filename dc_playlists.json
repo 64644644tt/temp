@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Mimosa 2000",
+        "url": "https://open.spotify.com/track/79bWkyd08EFDO0ZZuu7IRT",
+        "author": "Furacão 2000, Nyasia",
+        "duration": "2:21",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:25:13.111Z"
+      },
+      {
         "title": "Hey Daddy (Daddy's Home)",
         "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
         "author": "USHER",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:33:34.486Z"
-      },
-      {
-        "title": "On The Floor - Slowed & Reverb",
-        "url": "https://open.spotify.com/track/0okNkdV7hc6r9qxDR6UrWn",
-        "author": "Elliot Sutton",
-        "duration": "5:32",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:28:02.161Z"
       }
     ]
   }
