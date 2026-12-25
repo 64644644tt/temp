@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Bad Boy - slowed to perfection",
+        "url": "https://open.spotify.com/track/6oI1RI0BHTRjEmSiOiJkZd",
+        "author": "Luke Muzzic",
+        "duration": "3:14",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:20:51.830Z"
+      },
+      {
         "title": "Fuera Del Planeta - Instrumental Slowed",
         "url": "https://open.spotify.com/track/2Qti0FN1VOAy2CaXcFSawr",
         "author": "OutsU",
@@ -1083,15 +1092,6 @@
         "source": "youtube",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T19:17:53.234Z"
-      },
-      {
-        "title": "Shudhu Ekbar Bolo Tumi Je Amar | শুধু একবার বলো তুমি যে আমার | Arifin Shuvo | Achol | Kistimaat",
-        "url": "https://www.youtube.com/watch?v=UCG0FvKe6bQ",
-        "author": "G Series Movie Songs",
-        "duration": "5:18",
-        "source": "youtube",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T19:12:35.315Z"
       }
     ]
   }
