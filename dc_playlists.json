@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Mimosa 2000",
+        "url": "https://open.spotify.com/track/79bWkyd08EFDO0ZZuu7IRT",
+        "author": "Furacão 2000, Nyasia",
+        "duration": "2:21",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:06:28.747Z"
+      },
+      {
         "title": "Hey Daddy (Daddy's Home)",
         "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
         "author": "USHER",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-24T16:53:20.852Z"
-      },
-      {
-        "title": "AASHIQUI 2 MASHUP FULL SONG | KIRAN KAMATH | BEST BOLLYWOOD MASHUPS",
-        "url": "https://www.youtube.com/watch?v=izy2tV-Ssj8",
-        "author": "T-Series",
-        "duration": "5:03",
-        "source": "youtube",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-24T16:48:05.850Z"
       }
     ]
   }
