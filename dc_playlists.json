@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Ice On My Baby",
+        "url": "https://open.spotify.com/track/2DOzJWZCslTQFQPQf6hhhj",
+        "author": "Yung Bleu",
+        "duration": "3:38",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T07:27:38.231Z"
+      },
+      {
         "title": "I'll Do It - Slowed Down Version",
         "url": "https://open.spotify.com/track/1lAhLcq9nF1VUKUcEmGrEc",
         "author": "Heidi Montag",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-24T14:08:05.489Z"
-      },
-      {
-        "title": "Ela kè Leitada - Slowed",
-        "url": "https://open.spotify.com/track/14u5xfWkT6vn0pqSLLlBJK",
-        "author": "Prod.Nifour, Mc Gw, CACAU CHUU, Storys Funk",
-        "duration": "2:56",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-24T14:06:59.106Z"
       }
     ]
   }
