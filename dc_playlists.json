@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "On The Floor - Slowed & Reverb",
+        "url": "https://open.spotify.com/track/0okNkdV7hc6r9qxDR6UrWn",
+        "author": "Elliot Sutton",
+        "duration": "5:32",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:47:04.000Z"
+      },
+      {
         "title": "Gangnam Style X Give Me Everything",
         "url": "https://open.spotify.com/track/1czDZUkWU4KTiOW3SXcsxy",
         "author": "Six Dior",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:55:40.392Z"
-      },
-      {
-        "title": "Right Now (Na Na Na)",
-        "url": "https://open.spotify.com/track/5Ravsw8TmHN5wBiYPPYUFw",
-        "author": "Akon",
-        "duration": "4:01",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:51:39.370Z"
       }
     ]
   }
