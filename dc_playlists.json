@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "COOOK PARDON",
+        "url": "https://open.spotify.com/track/0P45YtqtAT6AkNDDX1lySE",
+        "author": "Lvbel C5, AKDO",
+        "duration": "1:32",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T16:07:18.287Z"
+      },
+      {
         "title": "I'll Do It - Slowed",
         "url": "https://open.spotify.com/track/3WFaJhHYAYIVVkBFFflaiJ",
         "author": "deprezz",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T08:11:42.424Z"
-      },
-      {
-        "title": "Don't Copy My Flow",
-        "url": "https://open.spotify.com/track/44HTE9IdjUk01DEAp54amH",
-        "author": "фрози, Mwizz, George Kipa",
-        "duration": "2:52",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T08:08:49.710Z"
       }
     ]
   }
