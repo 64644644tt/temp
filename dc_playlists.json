@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Hey Daddy (Daddy's Home)",
+        "url": "https://open.spotify.com/track/030OCtLMrljNhp8OWHBWW3",
+        "author": "USHER",
+        "duration": "3:44",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-25T08:02:44.409Z"
+      },
+      {
         "title": "Elefante",
         "url": "https://open.spotify.com/track/5s727A4OsVB8vG8eBo2D0s",
         "author": "NK",
@@ -1083,15 +1092,6 @@
         "source": "youtube",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-24T16:48:05.850Z"
-      },
-      {
-        "title": "O Saathi Lyrical Video | Baaghi 2 | Tiger Shroff | Disha Patani | Arko | Ahmed Khan Sajid Nadiadwala",
-        "url": "https://www.youtube.com/watch?v=YuXLN23ZGQo",
-        "author": "T-Series",
-        "duration": "4:30",
-        "source": "youtube",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-24T16:43:26.971Z"
       }
     ]
   }
