@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "24kGoldn - Mood (Lyrics) ft. Iann Dior",
+        "url": "https://youtube.com/watch?v=YVdn_aGjZIQ",
+        "author": "The Vibe Guide",
+        "duration": "2:21",
+        "source": "youtube",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-26T18:13:51.161Z"
+      },
+      {
         "title": "Akon - Right Now (Na Na Na) (Official Video)",
         "url": "https://youtube.com/watch?v=vIaH35-MLsk",
         "author": "Akon",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T16:12:37.773Z"
-      },
-      {
-        "title": "Mala - Slowed",
-        "url": "https://open.spotify.com/track/69ApXUBwoP79KuaLkkINXI",
-        "author": "MysticDreamer, skippless",
-        "duration": "3:47",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T16:08:50.718Z"
       }
     ]
   }
