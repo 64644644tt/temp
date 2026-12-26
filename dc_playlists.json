@@ -869,6 +869,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Akon - Right Now (Na Na Na) (Official Video)",
+        "url": "https://youtube.com/watch?v=vIaH35-MLsk",
+        "author": "Akon",
+        "duration": "5:01",
+        "source": "youtube",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-26T07:49:00.920Z"
+      },
+      {
         "title": "Say My Name",
         "url": "https://open.spotify.com/track/0YammaEkYSeo9vQYZ1OwS6",
         "author": "David Guetta, Bebe Rexha, J Balvin",
@@ -1083,15 +1092,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T16:08:50.718Z"
-      },
-      {
-        "title": "COOOK PARDON",
-        "url": "https://open.spotify.com/track/0P45YtqtAT6AkNDDX1lySE",
-        "author": "Lvbel C5, AKDO",
-        "duration": "1:32",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T16:07:18.287Z"
       }
     ]
   }
