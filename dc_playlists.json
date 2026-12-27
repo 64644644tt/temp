@@ -1426,6 +1426,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "greedy",
+        "url": "https://open.spotify.com/track/3rUGC1vUpkDG9CZFHMur1t",
+        "author": "Tate McRae",
+        "duration": "2:12",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-27T06:22:05.278Z"
+      },
+      {
         "title": "Con Calma",
         "url": "https://open.spotify.com/track/5w9c2J52mkdntKOmRLeM2m",
         "author": "Daddy Yankee, Snow",
@@ -1640,15 +1649,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T16:27:34.067Z"
-      },
-      {
-        "title": "Mimosa 2000",
-        "url": "https://open.spotify.com/track/79bWkyd08EFDO0ZZuu7IRT",
-        "author": "Furacão 2000, Nyasia",
-        "duration": "2:21",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-25T16:25:13.111Z"
       }
     ],
     "1569942152279236608": [
