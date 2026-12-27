@@ -1250,6 +1250,17 @@
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-25T16:12:37.773Z"
       }
+    ],
+    "1569942152279236608": [
+      {
+        "title": "Sahiba",
+        "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
+        "author": "Aditya Rikhari",
+        "duration": "3:10",
+        "source": "spotify",
+        "requester": "<@1332208677679005720>",
+        "playedAt": "2026-12-27T01:28:57.759Z"
+      }
     ]
   }
 }
