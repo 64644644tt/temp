@@ -295,15 +295,6 @@
           "source": "spotify"
         },
         {
-          "title": "I'll Do It - Slowed",
-          "url": "https://open.spotify.com/track/3WFaJhHYAYIVVkBFFflaiJ",
-          "author": "deprezz",
-          "duration": "4:27",
-          "durationMs": 266625,
-          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273d37dee0d87190156c78e020d",
-          "source": "spotify"
-        },
-        {
           "title": "COOOK PARDON",
           "url": "https://open.spotify.com/track/0P45YtqtAT6AkNDDX1lySE",
           "author": "Lvbel C5, AKDO",
@@ -608,10 +599,28 @@
           "durationMs": 198946,
           "thumbnail": "https://i.scdn.co/image/ab67616d0000b27367e400c9be79e6b0b0086880",
           "source": "spotify"
+        },
+        {
+          "title": "I'll Do It - Slowed",
+          "url": "https://open.spotify.com/track/3WFaJhHYAYIVVkBFFflaiJ",
+          "author": "deprezz",
+          "duration": "4:27",
+          "durationMs": 266625,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273d37dee0d87190156c78e020d",
+          "source": "spotify"
+        },
+        {
+          "title": "bye - slowed",
+          "url": "https://open.spotify.com/track/2msVL27VsXqIaDh1A9iSAO",
+          "author": "Altare",
+          "duration": "3:26",
+          "durationMs": 205716,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273e0f6229aa63b269ba7a3dfaa",
+          "source": "spotify"
         }
       ],
-      "trackCount": 44,
-      "lastSyncedAt": "2026-12-27T06:08:34.020Z"
+      "trackCount": 45,
+      "lastSyncedAt": "2026-12-27T15:17:45.992Z"
     }
   },
   "history": {
