@@ -47,7 +47,164 @@
       "url": "https://open.spotify.com/playlist/3FF1DSuddesjHXwoHX6QfN?si=8zRabQXiQHuCxtJ9cFE0aw&utm_source=copy-link&pi=sxy2d8mZRpKJn&sci=spotify%3Acard-config%3A418tJhXJkmuteR3i3tc4rz",
       "ownerId": "1477023784476082237",
       "ownerName": "Masachika",
-      "createdAt": "2026-12-22T06:22:20.167Z"
+      "createdAt": "2026-12-22T06:22:20.167Z",
+      "tracks": [
+        {
+          "title": "Sahiba",
+          "url": "https://open.spotify.com/track/0eLtIxPRNJfsmehITZ1qaJ",
+          "author": "Aditya Rikhari",
+          "duration": "3:10",
+          "durationMs": 190098,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7",
+          "source": "spotify"
+        },
+        {
+          "title": "Señorita",
+          "url": "https://open.spotify.com/track/0TK2YIli7K1leLovkQiNik",
+          "author": "Shawn Mendes, Camila Cabello",
+          "duration": "3:11",
+          "durationMs": 190960,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273e6095c382c2853667c1623eb",
+          "source": "spotify"
+        },
+        {
+          "title": "Galway Girl",
+          "url": "https://open.spotify.com/track/0afhq8XCExXpqazXczTSve",
+          "author": "Ed Sheeran",
+          "duration": "2:51",
+          "durationMs": 170826,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
+          "source": "spotify"
+        },
+        {
+          "title": "Attention",
+          "url": "https://open.spotify.com/track/5cF0dROlMOK5uNZtivgu50",
+          "author": "Charlie Puth",
+          "duration": "3:29",
+          "durationMs": 208786,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273897f73256b9128a9d70eaf66",
+          "source": "spotify"
+        },
+        {
+          "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+          "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
+          "author": "Charlie Puth, Selena Gomez",
+          "duration": "3:38",
+          "durationMs": 217706,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27315145482a542a9adb282250b",
+          "source": "spotify"
+        },
+        {
+          "title": "No Lie",
+          "url": "https://open.spotify.com/track/48QmG1dfvMuYLxMPt7KSRA",
+          "author": "Sean Paul, Dua Lipa",
+          "duration": "3:41",
+          "durationMs": 221176,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2732d564195ed3dd7b70d64862c",
+          "source": "spotify"
+        },
+        {
+          "title": "Jalebi Baby",
+          "url": "https://open.spotify.com/track/6GKGoi0FHzldk1ZRQoV1fv",
+          "author": "Tesher",
+          "duration": "3:09",
+          "durationMs": 189375,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27358ad3c6d598cb14b31c334dc",
+          "source": "spotify"
+        },
+        {
+          "title": "Sunflower",
+          "url": "https://open.spotify.com/track/4AxOb6Xmq9vY5xHP9aZQOI",
+          "author": "Shroomi, PANE",
+          "duration": "2:46",
+          "durationMs": 165877,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2731c685496e306c633835c96be",
+          "source": "spotify"
+        },
+        {
+          "title": "Night Changes",
+          "url": "https://open.spotify.com/track/5O2P9iiztwhomNh8xkR9lJ",
+          "author": "One Direction",
+          "duration": "3:47",
+          "durationMs": 226597,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27334a29f220057810cce98e1b4",
+          "source": "spotify"
+        },
+        {
+          "title": "Cheap Thrills (feat. Sean Paul)",
+          "url": "https://open.spotify.com/track/2ONIJ40u0Attbm3miIIpNO",
+          "author": "Sia, Sean Paul",
+          "duration": "3:44",
+          "durationMs": 224493,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27309fc2936525fc269032451c9",
+          "source": "spotify"
+        },
+        {
+          "title": "Starboy",
+          "url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+          "author": "The Weeknd, Daft Punk",
+          "duration": "3:50",
+          "durationMs": 230453,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
+          "source": "spotify"
+        },
+        {
+          "title": "love nwantiti (feat. Dj Yo! & AX'EL) - Remix",
+          "url": "https://open.spotify.com/track/4gvrJnKCKIPiacNsWVQwEU",
+          "author": "CKay, Dj Yo!, AX'EL",
+          "duration": "3:08",
+          "durationMs": 188368,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27339bb326b58346f99b8692745",
+          "source": "spotify"
+        },
+        {
+          "title": "Copines",
+          "url": "https://open.spotify.com/track/1Bhm5HNO1cq8olDbBmokyL",
+          "author": "Aya Nakamura",
+          "duration": "2:52",
+          "durationMs": 171720,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27356feea19a0436ec52a9217c9",
+          "source": "spotify"
+        },
+        {
+          "title": "Breathe",
+          "url": "https://open.spotify.com/track/267nfLfaSSDa9ivHncHynh",
+          "author": "Olly Alexander (Years & Years)",
+          "duration": "3:53",
+          "durationMs": 233228,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2737e98a30f3a9af0fb35771ae1",
+          "source": "spotify"
+        },
+        {
+          "title": "Attention",
+          "url": "https://open.spotify.com/track/6pDVjCUA3B1vg9waKutAsv",
+          "author": "The Weeknd",
+          "duration": "3:18",
+          "durationMs": 197653,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
+          "source": "spotify"
+        },
+        {
+          "title": "My Ordinary Life",
+          "url": "https://open.spotify.com/track/6tMdpUXfT70TD6Eh3XfB1p",
+          "author": "The Living Tombstone",
+          "duration": "3:51",
+          "durationMs": 230893,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273227edcd51b6622cdcbe9f43c",
+          "source": "spotify"
+        },
+        {
+          "title": "Don't Copy My Flow",
+          "url": "https://open.spotify.com/track/44HTE9IdjUk01DEAp54amH",
+          "author": "фрози, Mwizz, George Kipa",
+          "duration": "2:52",
+          "durationMs": 172382,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734f6bc9895cd6a42ada48ecee",
+          "source": "spotify"
+        }
+      ],
+      "trackCount": 17,
+      "lastSyncedAt": "2026-12-27T01:28:32.050Z"
     },
     "oni": {
       "name": "oni",
