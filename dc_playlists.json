@@ -1435,6 +1435,15 @@
     ],
     "1585214330406838416": [
       {
+        "title": "Apollo",
+        "url": "https://open.spotify.com/track/4AmmVjBLM2vICsO3tgTP0E",
+        "author": "Nightcore High, Timebelle",
+        "duration": "2:30",
+        "source": "spotify",
+        "requester": "<@1585299679560732684>",
+        "playedAt": "2026-12-28T20:11:45.942Z"
+      },
+      {
         "title": "Suzume",
         "url": "https://open.spotify.com/track/1n1y2kFPISpF9WGD3JaFo5",
         "author": "RADWIMPS, Toaka",
@@ -1649,15 +1658,6 @@
         "source": "spotify",
         "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-27T15:37:30.561Z"
-      },
-      {
-        "title": "Buttons",
-        "url": "https://open.spotify.com/track/314QzMOrpNUqWBUozYshf6",
-        "author": "The Pussycat Dolls",
-        "duration": "3:46",
-        "source": "spotify",
-        "requester": "<@1203088649558687831>",
-        "playedAt": "2026-12-27T15:37:18.819Z"
       }
     ],
     "1569942152279236608": [
