@@ -1441,6 +1441,15 @@
         "duration": "1:03:04",
         "source": "youtube",
         "requester": "<@1203088649558687831>",
+        "playedAt": "2026-12-29T22:59:55.293Z"
+      },
+      {
+        "title": "Genshin Impact Loading Screen 1 Hour Night Mode Extended Relaxing Music",
+        "url": "https://www.youtube.com/watch?v=zcZACSlRPEw",
+        "author": "maserik",
+        "duration": "1:03:04",
+        "source": "youtube",
+        "requester": "<@1203088649558687831>",
         "playedAt": "2026-12-29T21:54:48.498Z"
       },
       {
@@ -1649,15 +1658,6 @@
         "source": "spotify",
         "requester": "<@1585299679560732684>",
         "playedAt": "2026-12-28T20:35:14.428Z"
-      },
-      {
-        "title": "Play Date",
-        "url": "https://open.spotify.com/track/26JuY3pwI5lAtPwYYdqA91",
-        "author": "Melanie Martinez",
-        "duration": "3:00",
-        "source": "spotify",
-        "requester": "<@1585299679560732684>",
-        "playedAt": "2026-12-28T20:32:14.121Z"
       }
     ],
     "1569942152279236608": [
