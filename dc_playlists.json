@@ -1174,6 +1174,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Fursat",
+        "url": "https://open.spotify.com/track/1pQS8KQd8fj2KRjnYBk0RD",
+        "author": "Arjun Kanungo, Mayur Puri",
+        "duration": "4:37",
+        "source": "spotify",
+        "requester": "<@1332208677679005720>",
+        "playedAt": "2026-12-30T15:24:37.944Z"
+      },
+      {
         "title": "Sohena Jatona | Arfin Rumey | সহেনা যাতনা | আরফিন রুমি | ‍Music Video",
         "url": "https://youtube.com/watch?v=vTr7Bl9P9ls",
         "author": "Sangeeta Music",
@@ -1388,15 +1397,6 @@
         "source": "spotify",
         "requester": "<@1477023784476082237>",
         "playedAt": "2026-12-22T06:40:43.170Z"
-      },
-      {
-        "title": "Attention",
-        "url": "https://open.spotify.com/track/5cF0dROlMOK5uNZtivgu50",
-        "author": "Charlie Puth",
-        "duration": "3:29",
-        "source": "spotify",
-        "requester": "<@1477023784476082237>",
-        "playedAt": "2026-12-22T06:37:14.114Z"
       }
     ],
     "1560323297286029404": [
