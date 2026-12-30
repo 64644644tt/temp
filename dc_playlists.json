@@ -40,7 +40,200 @@
       "url": "https://open.spotify.com/playlist/1tlTIkrQVdlPqVjdeg8vIE?si=TGql0YS2QN6wNKhq_R4dkA&utm_source=copy-link&sci=spotify%3Acard-config%3A5iaLATtZkGXkJu9zTyXSkf",
       "ownerId": "1477023784476082237",
       "ownerName": "Masachika",
-      "createdAt": "2026-12-20T11:31:53.018Z"
+      "createdAt": "2026-12-20T11:31:53.018Z",
+      "tracks": [
+        {
+          "title": "Fursat",
+          "url": "https://open.spotify.com/track/1pQS8KQd8fj2KRjnYBk0RD",
+          "author": "Arjun Kanungo, Mayur Puri",
+          "duration": "4:37",
+          "durationMs": 276746,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c9a394758a41c6aba04a2241",
+          "source": "spotify"
+        },
+        {
+          "title": "love nwantiti (ah ah ah)",
+          "url": "https://open.spotify.com/track/2Xr1dTzJee307rmrkt8c0g",
+          "author": "CKay",
+          "duration": "2:26",
+          "durationMs": 145800,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273405fdad252857e01dbced96a",
+          "source": "spotify"
+        },
+        {
+          "title": "blue",
+          "url": "https://open.spotify.com/track/3be9ACTxtcL6Zm4vJRUiPG",
+          "author": "yung kai",
+          "duration": "3:34",
+          "durationMs": 214357,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273e3c060bdd41fed06a866c494",
+          "source": "spotify"
+        },
+        {
+          "title": "Husn",
+          "url": "https://open.spotify.com/track/0TL0LFcwIBF5eX7arDIKxY",
+          "author": "Anuv Jain",
+          "duration": "3:38",
+          "durationMs": 217894,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2730d3449f333a83a25feb423f8",
+          "source": "spotify"
+        },
+        {
+          "title": "Jo Tum Mere Ho",
+          "url": "https://open.spotify.com/track/0eCajpR75pDW0r64U6hP2x",
+          "author": "Anuv Jain",
+          "duration": "4:12",
+          "durationMs": 251813,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27372a77d038887cdc425f5ee55",
+          "source": "spotify"
+        },
+        {
+          "title": "Dandelions",
+          "url": "https://open.spotify.com/track/2eAvDnpXP5W0cVtiI0PUxV",
+          "author": "Ruth B.",
+          "duration": "3:54",
+          "durationMs": 233720,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273b09403f05bc0c306cf96990f",
+          "source": "spotify"
+        },
+        {
+          "title": "Night Changes",
+          "url": "https://open.spotify.com/track/5O2P9iiztwhomNh8xkR9lJ",
+          "author": "One Direction",
+          "duration": "3:47",
+          "durationMs": 226597,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27334a29f220057810cce98e1b4",
+          "source": "spotify"
+        },
+        {
+          "title": "I Wanna Be Yours",
+          "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n",
+          "author": "Arctic Monkeys",
+          "duration": "3:04",
+          "durationMs": 183956,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
+          "source": "spotify"
+        },
+        {
+          "title": "Perfect",
+          "url": "https://open.spotify.com/track/0tgVpDi06FyKpA1z0VMD4v",
+          "author": "Ed Sheeran",
+          "duration": "4:23",
+          "durationMs": 263400,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
+          "source": "spotify"
+        },
+        {
+          "title": "Sunflower - Spider-Man: Into the Spider-Verse",
+          "url": "https://open.spotify.com/track/3KkXRkHbMCARz0aVfEt68P",
+          "author": "Post Malone, Swae Lee",
+          "duration": "2:38",
+          "durationMs": 158040,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273e2e352d89826aef6dbd5ff8f",
+          "source": "spotify"
+        },
+        {
+          "title": "Shape of You",
+          "url": "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3",
+          "author": "Ed Sheeran",
+          "duration": "3:54",
+          "durationMs": 233712,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
+          "source": "spotify"
+        },
+        {
+          "title": "Gata Only",
+          "url": "https://open.spotify.com/track/6XjDF6nds4DE2BBbagZol6",
+          "author": "FloyyMenor, Cris MJ",
+          "duration": "3:42",
+          "durationMs": 222000,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273c4583f3ad76630879a75450a",
+          "source": "spotify"
+        },
+        {
+          "title": "PELIGROSA",
+          "url": "https://open.spotify.com/track/5PCGEfALcpGtURIuTqvX0R",
+          "author": "FloyyMenor",
+          "duration": "2:15",
+          "durationMs": 134930,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273d0495d03671b5d9a365db8f5",
+          "source": "spotify"
+        },
+        {
+          "title": "Don't Copy My Flow",
+          "url": "https://open.spotify.com/track/44HTE9IdjUk01DEAp54amH",
+          "author": "фрози, Mwizz, George Kipa",
+          "duration": "2:52",
+          "durationMs": 172382,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734f6bc9895cd6a42ada48ecee",
+          "source": "spotify"
+        },
+        {
+          "title": "Let Her Go x Husn",
+          "url": "https://open.spotify.com/track/4VwtgVb3E4cyffX1Y0YZyk",
+          "author": "Luke Muzzic",
+          "duration": "4:07",
+          "durationMs": 247054,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273a5b55ff1a7bc277e9c3d97aa",
+          "source": "spotify"
+        },
+        {
+          "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+          "url": "https://open.spotify.com/track/54PbBpquVfhfrwRwvjSXbI",
+          "author": "Charlie Puth, Selena Gomez",
+          "duration": "3:38",
+          "durationMs": 217706,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b27315145482a542a9adb282250b",
+          "source": "spotify"
+        },
+        {
+          "title": "Attention",
+          "url": "https://open.spotify.com/track/5cF0dROlMOK5uNZtivgu50",
+          "author": "Charlie Puth",
+          "duration": "3:29",
+          "durationMs": 208786,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b273897f73256b9128a9d70eaf66",
+          "source": "spotify"
+        },
+        {
+          "title": "No Lie",
+          "url": "https://open.spotify.com/track/48QmG1dfvMuYLxMPt7KSRA",
+          "author": "Sean Paul, Dua Lipa",
+          "duration": "3:41",
+          "durationMs": 221176,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2732d564195ed3dd7b70d64862c",
+          "source": "spotify"
+        },
+        {
+          "title": "Starboy",
+          "url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+          "author": "The Weeknd, Daft Punk",
+          "duration": "3:50",
+          "durationMs": 230453,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2734718e2b124f79258be7bc452",
+          "source": "spotify"
+        },
+        {
+          "title": "Until I Found You",
+          "url": "https://open.spotify.com/track/6VhuP99TE6gYNQRJIlAWFD",
+          "author": "Stephen Sanchez",
+          "duration": "2:57",
+          "durationMs": 176666,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2739522042f86d0bb0d4e9e3783",
+          "source": "spotify"
+        },
+        {
+          "title": "Cheap Thrills (feat. Sean Paul)",
+          "url": "https://open.spotify.com/track/6b3b7lILUJqXcp6w9wNQSm",
+          "author": "Sia, Sean Paul",
+          "duration": "3:45",
+          "durationMs": 224813,
+          "thumbnail": "https://i.scdn.co/image/ab67616d0000b2739f5a5f3d50cd3939ba8e465c",
+          "source": "spotify"
+        }
+      ],
+      "trackCount": 21,
+      "lastSyncedAt": "2026-12-30T15:24:25.471Z"
     },
     "aru2": {
       "name": "aru2",
