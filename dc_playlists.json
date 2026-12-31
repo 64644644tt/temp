@@ -1174,6 +1174,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Starboy",
+        "url": "https://open.spotify.com/track/7MXVkk9YMctZqd1Srtv4MB",
+        "author": "The Weeknd, Daft Punk",
+        "duration": "3:50",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-31T13:14:50.733Z"
+      },
+      {
         "title": "Cheap Thrills (feat. Sean Paul)",
         "url": "https://open.spotify.com/track/2ONIJ40u0Attbm3miIIpNO",
         "author": "Sia, Sean Paul",
@@ -1388,15 +1397,6 @@
         "source": "youtube",
         "requester": "<@1551265279932112932>",
         "playedAt": "2026-12-23T18:32:58.142Z"
-      },
-      {
-        "title": "SIENTE DANCE (Slowed)",
-        "url": "https://youtube.com/watch?v=nVAhtk6wFl0",
-        "author": "Lowx",
-        "duration": "2:33",
-        "source": "youtube",
-        "requester": "<@1551265279932112932>",
-        "playedAt": "2026-12-23T18:30:18.371Z"
       }
     ],
     "1560323297286029404": [
