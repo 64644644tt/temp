@@ -1174,6 +1174,15 @@
     ],
     "1527722410877653022": [
       {
+        "title": "Attention",
+        "url": "https://open.spotify.com/track/6pDVjCUA3B1vg9waKutAsv",
+        "author": "The Weeknd",
+        "duration": "3:18",
+        "source": "spotify",
+        "requester": "<@1477023784476082237>",
+        "playedAt": "2026-12-31T13:28:41.908Z"
+      },
+      {
         "title": "Breathe",
         "url": "https://open.spotify.com/track/267nfLfaSSDa9ivHncHynh",
         "author": "Olly Alexander (Years & Years)",
@@ -1388,15 +1397,6 @@
         "source": "youtube",
         "requester": "<@1332208677679005720>",
         "playedAt": "2026-12-24T05:17:30.077Z"
-      },
-      {
-        "title": "TheFatRat & Cecilia Gault - Escaping Gravity [Chapter 3]",
-        "url": "https://youtube.com/watch?v=xfGrN3ZsPLA",
-        "author": "TheFatRat",
-        "duration": "3:26",
-        "source": "youtube",
-        "requester": "<@1332208677679005720>",
-        "playedAt": "2026-12-24T05:12:36.753Z"
       }
     ],
     "1560323297286029404": [
